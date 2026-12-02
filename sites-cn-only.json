@@ -1,0 +1,355 @@
+{
+ "name": "影视站点（中国大陆站点，本机实测能打开）",
+ "rows": {
+  "movies": [
+   {
+    "name": "CCTV 节目官网",
+    "url": "https://tv.cctv.com/",
+    "mirrors": [],
+    "tags": [
+     "央视",
+     "免费"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "CCTV 栏目大全",
+    "url": "https://tv.cctv.com/lm/",
+    "mirrors": [],
+    "tags": [
+     "央视",
+     "免费"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "1905 电影网",
+    "url": "https://www.1905.com/",
+    "mirrors": [],
+    "tags": [
+     "电影",
+     "部分免费"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "1905 电影网(移动版)",
+    "url": "https://m.1905.com/",
+    "mirrors": [],
+    "tags": [
+     "电影",
+     "部分免费"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "腾讯视频",
+    "url": "https://v.qq.com/",
+    "mirrors": [],
+    "tags": [
+     "电影",
+     "剧集",
+     "多数需会员"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "爱奇艺",
+    "url": "https://www.iqiyi.com/",
+    "mirrors": [],
+    "tags": [
+     "电影",
+     "剧集",
+     "多数需会员"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "优酷",
+    "url": "https://www.youku.com/",
+    "mirrors": [],
+    "tags": [
+     "电影",
+     "剧集",
+     "多数需会员"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "芒果TV",
+    "url": "https://www.mgtv.com/",
+    "mirrors": [],
+    "tags": [
+     "综艺",
+     "剧集",
+     "多数需会员"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   }
+  ],
+  "tv": [
+   {
+    "name": "CCTV 节目官网",
+    "url": "https://tv.cctv.com/",
+    "mirrors": [],
+    "tags": [
+     "央视",
+     "免费"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "芒果TV",
+    "url": "https://www.mgtv.com/",
+    "mirrors": [],
+    "tags": [
+     "综艺",
+     "多数需会员"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "腾讯视频",
+    "url": "https://v.qq.com/",
+    "mirrors": [],
+    "tags": [
+     "剧集",
+     "多数需会员"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "爱奇艺",
+    "url": "https://www.iqiyi.com/",
+    "mirrors": [],
+    "tags": [
+     "剧集",
+     "多数需会员"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "优酷",
+    "url": "https://www.youku.com/",
+    "mirrors": [],
+    "tags": [
+     "剧集",
+     "多数需会员"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   }
+  ],
+  "sports": [],
+  "anime": [
+   {
+    "name": "bilibili 番剧区",
+    "url": "https://www.bilibili.com/anime/",
+    "mirrors": [],
+    "tags": [
+     "番剧",
+     "部分需大会员"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "bilibili",
+    "url": "https://www.bilibili.com/",
+    "mirrors": [],
+    "tags": [
+     "番剧",
+     "影视",
+     "部分需大会员"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "AcFun",
+    "url": "https://www.acfun.cn/",
+    "mirrors": [],
+    "tags": [
+     "番剧"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "哔咪动漫",
+    "url": "https://www.bimiacg14.net/",
+    "mirrors": [],
+    "tags": [
+     "动漫",
+     "免费"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "OmoFun",
+    "url": "https://www.omofuns.com/",
+    "mirrors": [],
+    "tags": [
+     "动漫",
+     "免费"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "西瓜卡通",
+    "url": "https://www.xgcartoon.com/",
+    "mirrors": [],
+    "tags": [
+     "动漫",
+     "国产动画",
+     "免费"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   }
+  ],
+  "live": [
+   {
+    "name": "CCTV 直播大全",
+    "url": "https://tv.cctv.com/live/",
+    "mirrors": [],
+    "tags": [
+     "央视直播",
+     "免费"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "虎牙直播",
+    "url": "https://www.huya.com/",
+    "mirrors": [],
+    "tags": [
+     "直播",
+     "免费"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "斗鱼直播",
+    "url": "https://www.douyu.com/",
+    "mirrors": [],
+    "tags": [
+     "直播",
+     "免费"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "西瓜视频",
+    "url": "https://www.ixigua.com/",
+    "mirrors": [],
+    "tags": [
+     "视频",
+     "免费"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "抖音",
+    "url": "https://v.douyin.com/",
+    "mirrors": [],
+    "tags": [
+     "短视频",
+     "免费"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   }
+  ],
+  "more": [
+   {
+    "name": "网易云音乐",
+    "url": "https://music.163.com/",
+    "mirrors": [],
+    "tags": [
+     "音乐"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "猫耳FM",
+    "url": "https://www.missevan.com/",
+    "mirrors": [],
+    "tags": [
+     "广播剧",
+     "音频"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "克拉克拉",
+    "url": "https://kilakila.cn/",
+    "mirrors": [],
+    "tags": [
+     "广播剧",
+     "音频"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "5nd 音乐",
+    "url": "https://www.5nd.com/",
+    "mirrors": [],
+    "tags": [
+     "音乐"
+    ],
+    "group": "Mainland China",
+    "pick": true,
+    "index": false
+   }
+  ]
+ }
+}
