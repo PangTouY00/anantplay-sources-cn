@@ -1,0 +1,7552 @@
+{
+ "name": "影视站点（这台网络直连可用）",
+ "rows": {
+  "movies": [
+   {
+    "name": "Bingr",
+    "url": "https://bingr.one/",
+    "mirrors": [],
+    "tags": [],
+    "group": "",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Atlantic",
+    "url": "https://atlantic.bz/",
+    "mirrors": [
+     "https://fprime.at/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "ShuttleTV",
+    "url": "https://shuttletv.pk/",
+    "mirrors": [
+     "https://shuttletv.me/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "SweetFox",
+    "url": "https://sweetfox.st/",
+    "mirrors": [
+     "http://sweetfox.app/",
+     "https://111flix.net/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "FlyStream",
+    "url": "https://flystream.net/",
+    "mirrors": [
+     "https://flystream.pk/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "CineLite",
+    "url": "https://cinelite.xyz/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Vivarium",
+    "url": "https://vivarium.st/",
+    "mirrors": [
+     "https://vivarium.cx/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "ArrowTV",
+    "url": "https://arrowtv.net/",
+    "mirrors": [
+     "https://arrowtv.st/",
+     "https://www.cinezo.st/",
+     "https://www.flikhub.net/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Cinejoy",
+    "url": "https://cinejoy.pk/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Movy",
+    "url": "https://www.movy.sx/",
+    "mirrors": [
+     "http://www.racz.to"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Vumeto",
+    "url": "https://vumeto.live/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "7Movies",
+    "url": "https://7movies.ws/",
+    "mirrors": [
+     "https://7movies.ac/",
+     "https://7shows.st/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Catflix",
+    "url": "https://catflix.mov/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "MeowTV",
+    "url": "https://meowtv.ru/",
+    "mirrors": [
+     "https://flickystream.mov/"
+    ],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Flixer",
+    "url": "https://flixer.gd",
+    "mirrors": [
+     "https://flixer.cx/",
+     "https://hexa.su/"
+    ],
+    "tags": [
+     "1080p",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Ghostflix",
+    "url": "https://ghostflix.st/",
+    "mirrors": [
+     "https://redflix.st/",
+     "https://redflix.ac/"
+    ],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "dulo",
+    "url": "https://dulo.mov/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "BingeBang",
+    "url": "https://bingebang.sx/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Chillflix",
+    "url": "https://chillflix.lol/",
+    "mirrors": [
+     "https://toflix.co/",
+     "https://vuflix.co/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "moanatv.",
+    "url": "https://lfmx.app/",
+    "mirrors": [
+     "https://moanatv.live/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Reelix",
+    "url": "https://reelix.ac/",
+    "mirrors": [
+     "https://coreflix.tv/"
+    ],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Basement",
+    "url": "https://basement.rest/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "P-Stream Forks",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Aether",
+    "url": "https://aether.st/",
+    "mirrors": [
+     "https://aether.cx/",
+     "https://aether.ist/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "P-Stream Forks",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Cno",
+    "url": "https://cno.to/",
+    "mirrors": [
+     "https://beta.cno.to/",
+     "https://fli.cx/"
+    ],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "LE MOVIE",
+    "url": "https://lemovie.site/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "EE3",
+    "url": "https://ee3.me/",
+    "mirrors": [
+     "https://rips.cc/"
+    ],
+    "tags": [
+     "1080p",
+     "Pop up + Redirect Free",
+     "Invite Codes: mpgh or 1hack",
+     "Requires Sign-Up"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "PressPlay",
+    "url": "https://pressplayz.top/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "External Subs"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "1Waves",
+    "url": "http://1waves.gd/",
+    "mirrors": [
+     "https://www.1flex.org/",
+     "https://www.1tube.org/"
+    ],
+    "tags": [
+     "8 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "AniCine",
+    "url": "https://anicine.live/",
+    "mirrors": [],
+    "tags": [
+     "11 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Primeshows",
+    "url": "https://www.primeshows.org/",
+    "mirrors": [
+     "https://netshows.xyz/",
+     "https://youshows.org/"
+    ],
+    "tags": [
+     "9 Sources",
+     "Ad-Toggle"
+    ],
+    "group": "Multi-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "ZetMoon",
+    "url": "https://zetmoon.live/",
+    "mirrors": [],
+    "tags": [
+     "39 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Fireflix",
+    "url": "https://fireflix4.pages.dev/",
+    "mirrors": [],
+    "tags": [
+     "7 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Plex",
+    "url": "https://watch.plex.tv/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "720p"
+    ],
+    "group": "Free w/ Ads",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Pluto",
+    "url": "https://pluto.tv/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "720p"
+    ],
+    "group": "Free w/ Ads",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "VK",
+    "url": "https://vknext.net/",
+    "mirrors": [
+     "https://vkvideo.ru/"
+    ],
+    "tags": [],
+    "group": "Video Streaming",
+    "pick": true,
+    "index": false,
+    "note": "primary https://vkvideo.ru/ answered 000; using this mirror instead"
+   },
+   {
+    "name": "YouTube",
+    "url": "https://playlists.at/youtube/search/",
+    "mirrors": [
+     "https://www.youtube.com/"
+    ],
+    "tags": [],
+    "group": "Video Streaming",
+    "pick": true,
+    "index": false,
+    "note": "primary https://www.youtube.com/ answered 000; using this mirror instead"
+   },
+   {
+    "name": "BiliBili",
+    "url": "https://www.bilibili.com/",
+    "mirrors": [
+     "https://mikuinv.apicalshark.dedyn.io/",
+     "https://watch.typetype.video/",
+     "https://typetype.video/",
+     "https://www.bilibili.tv/"
+    ],
+    "tags": [],
+    "group": "Video Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Nico Nico",
+    "url": "https://watch.typetype.video/",
+    "mirrors": [
+     "https://www.nicovideo.jp/",
+     "https://typetype.video/"
+    ],
+    "tags": [],
+    "group": "Video Streaming",
+    "pick": true,
+    "index": false,
+    "note": "primary https://www.nicovideo.jp/ answered 000; using this mirror instead"
+   },
+   {
+    "name": "WCO",
+    "url": "https://www.wco.tv/",
+    "mirrors": [
+     "https://www.wcostream.tv/",
+     "https://www.wcoforever.net/",
+     "https://www.wcoflix.tv",
+     "https://www.wcoanimesub.tv/",
+     "https://www.wcoanimedub.tv/"
+    ],
+    "tags": [
+     "TV",
+     "Movies",
+     "Anime"
+    ],
+    "group": "Cartoon Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "DramaHQ",
+    "url": "https://dramahq.tv/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Sleepy",
+    "url": "https://sleepy.lat/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Bingr",
+    "url": "https://bingr.st/home",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "M-Zone",
+    "url": "https://m-zone.cc/",
+    "mirrors": [
+     "https://m-zone.org/"
+    ],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "ThugTV",
+    "url": "https://thugtv.st",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Reeflix",
+    "url": "https://reeflix.st/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Movie Night",
+    "url": "https://movienig.ht/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "MovieBite",
+    "url": "https://moviebite.org/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "SvStream",
+    "url": "https://svstream.cc/",
+    "mirrors": [
+     "https://nomorflix.cc/",
+     "https://diostream.cc/"
+    ],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Moonflix",
+    "url": "https://moonflix.website/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Cinema (BZ)",
+    "url": "https://cinema.army/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "TaroFlix",
+    "url": "https://taroflix.net/",
+    "mirrors": [
+     "https://cinetaro.to/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Plyx",
+    "url": "https://plyx.cc/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Zenox",
+    "url": "https://zenox.lol/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Nexa",
+    "url": "https://nexa.mov/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "4Movie",
+    "url": "https://4movie.in/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Ad-Toggle",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Freekz",
+    "url": "https://freekz.to/",
+    "mirrors": [
+     "https://zxcstream.com/"
+    ],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "watched",
+    "url": "https://watched.cx/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "RIVO",
+    "url": "https://rivo.st/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "GreyBox",
+    "url": "https://greyboxtv.duckdns.org",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Bowd",
+    "url": "https://bowdtv.com/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "CinemaOS",
+    "url": "https://cinemaos.in",
+    "mirrors": [
+     "https://cinemaos.live/",
+     "https://cinemaos.tech/",
+     "https://cinemaos.me"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false,
+    "note": "primary https://cinemaos.live/ answered 403; using this mirror instead"
+   },
+   {
+    "name": "Kaizoku",
+    "url": "https://kaizoku.site/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "driftly",
+    "url": "https://driftly.live/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "VaultPlayer",
+    "url": "https://vaultplayer.co.uk/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "VidPlay",
+    "url": "https://vidplay.to/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "PFlix",
+    "url": "https://pflix.net/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Tonitrus",
+    "url": "https://tonitrus.online/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "HiveX",
+    "url": "https://hivex.stream/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Nxsha",
+    "url": "https://web.nxsha.app/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "cineruv",
+    "url": "https://cineruv.website/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "CineBros",
+    "url": "https://cinebros.net/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "MovieNerds",
+    "url": "https://movienerds.site/",
+    "mirrors": [
+     "https://vidflix.live/",
+     "https://movieplex.online/"
+    ],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Smashystream",
+    "url": "https://smashystream.xyz/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "NOVA",
+    "url": "https://novahd.cc/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Zoryva X",
+    "url": "https://zoryva.me/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "frameXTV",
+    "url": "https://framextv.cc/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "NetPlay",
+    "url": "https://netplayz.icu/",
+    "mirrors": [
+     "https://cinelove.live/"
+    ],
+    "tags": [
+     "1080p",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Kofi",
+    "url": "https://kofi.mov/",
+    "mirrors": [],
+    "tags": [
+     "720p"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Youplex",
+    "url": "https://youplex.site/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "All About Movies",
+    "url": "https://allaboutmovies.pages.dev/",
+    "mirrors": [],
+    "tags": [
+     "1080p"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "kstream",
+    "url": "https://kdesa.stream/",
+    "mirrors": [
+     "https://kdesa.app/"
+    ],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs"
+    ],
+    "group": "P-Stream Forks",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Cinefork",
+    "url": "https://cinefork.net/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "P-Stream Forks",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "FMFAU",
+    "url": "https://fmfau.com/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "External Subs",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "P-Stream Forks",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "StreamWatch",
+    "url": "https://streamwatch.online/",
+    "mirrors": [
+     "https://pstream.site/"
+    ],
+    "tags": [
+     "1080p",
+     "External Subs"
+    ],
+    "group": "P-Stream Forks",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "StreamingUnity",
+    "url": "https://streamingunity.day/",
+    "mirrors": [],
+    "tags": [
+     "720p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "ShowBox",
+    "url": "https://www.showbox.media/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Popup + Redirect Free",
+     "Use"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Abibli",
+    "url": "https://abibli.com/",
+    "mirrors": [],
+    "tags": [
+     "720p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Filmo",
+    "url": "https://filmo.to/",
+    "mirrors": [],
+    "tags": [
+     "720p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Play4u",
+    "url": "https://play4u.org/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "OnionPlay",
+    "url": "https://onionplay.ae/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Switch to Dedicated First Player"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AZMovies",
+    "url": "https://azmovies.to/",
+    "mirrors": [],
+    "tags": [
+     "720p",
+     "External Subs",
+     "Some 3rd Party Hosts"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Levidia",
+    "url": "https://www.levidia.ch/",
+    "mirrors": [
+     "https://supernova.to/",
+     "https://ww1.goojara.to/"
+    ],
+    "tags": [
+     "720p"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "SubSL",
+    "url": "https://subsl.top/",
+    "mirrors": [],
+    "tags": [
+     "1080p"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "PrimeWire",
+    "url": "https://www.primewire.mov/",
+    "mirrors": [
+     "https://primewire.zip/",
+     "https://primewire.pw/"
+    ],
+    "tags": [
+     "1080p",
+     "Mostly 3rd Party Hosts"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "YesMovie",
+    "url": "https://ww1.yesmovies.ag/",
+    "mirrors": [],
+    "tags": [
+     "720p"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "HollyMovieHD",
+    "url": "https://novamovie.net/",
+    "mirrors": [
+     "https://hollymoviehd.cc/",
+     "https://yeshd.net/",
+     "https://nmovies.cc/"
+    ],
+    "tags": [
+     "1080p"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false,
+    "note": "primary https://hollymoviehd.cc/ answered 403; using this mirror instead"
+   },
+   {
+    "name": "Downloads-Anymovies",
+    "url": "https://www.downloads-anymovies.co/",
+    "mirrors": [],
+    "tags": [
+     "1080p"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "MovieBox",
+    "url": "https://movieboxonline.net",
+    "mirrors": [
+     "https://officialmoviebox.com/",
+     "https://123moviesfree.club/",
+     "https://netnaija.film",
+     "https://m2box.org/"
+    ],
+    "tags": [
+     "1080p",
+     "Popup + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "LookMovie",
+    "url": "https://lookmovie2.to/",
+    "mirrors": [
+     "https://lookmovie2.la/",
+     "https://lookmovie0.to/",
+     "https://lookmovie4.to/",
+     "https://lookmovie5.to/",
+     "https://lookmovie6.to/"
+    ],
+    "tags": [
+     "480p",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Fusion Movies",
+    "url": "https://www4.fusionmovies.to/",
+    "mirrors": [],
+    "tags": [
+     "480p"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "TonkaCine",
+    "url": "https://tonkacine.watch/",
+    "mirrors": [],
+    "tags": [
+     "9 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AuroraScreen",
+    "url": "https://www.aurorascreen.mov/",
+    "mirrors": [
+     "https://www.aurorascreen.org/"
+    ],
+    "tags": [
+     "4 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Vidbox",
+    "url": "https://vidbox.wtf/",
+    "mirrors": [
+     "https://cinehd.vc/"
+    ],
+    "tags": [
+     "46 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "CandleStream",
+    "url": "https://candlestream.xyz/#home",
+    "mirrors": [],
+    "tags": [
+     "21 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "HydraHD",
+    "url": "https://hydrahd.gd/",
+    "mirrors": [
+     "https://hydrahd.com/"
+    ],
+    "tags": [
+     "13 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "HDToday",
+    "url": "https://hdtoday.com.tr/",
+    "mirrors": [],
+    "tags": [
+     "38 Sources",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Cineshine",
+    "url": "https://cineshine.org/",
+    "mirrors": [],
+    "tags": [
+     "38 Sources",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Comvie",
+    "url": "https://comvie.lol/",
+    "mirrors": [],
+    "tags": [
+     "39 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Youflex",
+    "url": "https://youflex.top/",
+    "mirrors": [],
+    "tags": [
+     "30 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Heartive",
+    "url": "https://heartivewatch.pages.dev/",
+    "mirrors": [],
+    "tags": [
+     "12 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Flyflix",
+    "url": "https://flyflix.app/",
+    "mirrors": [],
+    "tags": [
+     "23 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "WatchSeries",
+    "url": "https://watchseries.bar/",
+    "mirrors": [
+     "https://watchseries.show/"
+    ],
+    "tags": [
+     "8 Sources",
+     "Ad-Toggle"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Flixvo",
+    "url": "https://flixvo.fun/",
+    "mirrors": [
+     "https://flixvo.pro/"
+    ],
+    "tags": [
+     "30 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false,
+    "note": "primary https://flixvo.pro/ answered 403; using this mirror instead"
+   },
+   {
+    "name": "Bingeflix",
+    "url": "https://bingeflix.tv/",
+    "mirrors": [],
+    "tags": [
+     "11 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "StreameX",
+    "url": "https://streamex.ws/",
+    "mirrors": [
+     "https://streamex.hn/"
+    ],
+    "tags": [
+     "15 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false,
+    "note": "primary https://streamex.hn/ answered 503; using this mirror instead"
+   },
+   {
+    "name": "Pawflix",
+    "url": "https://pawflix.foo.ng/",
+    "mirrors": [],
+    "tags": [
+     "41 Sources",
+     "Redirect + Popup Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "CinebyTV",
+    "url": "https://cinebytv.com",
+    "mirrors": [],
+    "tags": [
+     "16 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "FishyStream",
+    "url": "https://fishystream-app.pages.dev/",
+    "mirrors": [],
+    "tags": [
+     "24 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "TVids",
+    "url": "https://www.tvids.to/",
+    "mirrors": [
+     "https://www.tvids.net/",
+     "https://watch-tvseries.net/",
+     "https://tvids.me/"
+    ],
+    "tags": [
+     "11 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Movies To Watch",
+    "url": "https://www.moviestowatch.top/",
+    "mirrors": [],
+    "tags": [
+     "25 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "WatchOrbit",
+    "url": "https://watchorbit.me/",
+    "mirrors": [],
+    "tags": [
+     "51 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Moviepire",
+    "url": "https://moviepire.ru/",
+    "mirrors": [
+     "https://phland.org/"
+    ],
+    "tags": [
+     "38 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Ev01",
+    "url": "https://ev01.ws/",
+    "mirrors": [],
+    "tags": [
+     "54 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Warflix",
+    "url": "https://warflix.im/",
+    "mirrors": [],
+    "tags": [
+     "29 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "FlixFusion",
+    "url": "https://flixfusion.cyou/",
+    "mirrors": [],
+    "tags": [
+     "40 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Video Dictionary",
+    "url": "https://videodictionary.kwebpia.net/?m=Full_Movies",
+    "mirrors": [
+     "https://www.freegreatmovies.com/",
+     "https://vole.wtf/voleflix/",
+     "https://www.openculture.com/freemoviesonline",
+     "https://moviesfoundonline.com/",
+     "https://www.youtube.com/feed/storefront?bp=ogUCKAY%3D"
+    ],
+    "tags": [
+     "YouTube Movie Collections"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "PopcornFlix",
+    "url": "https://popcornflix.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Prime Video Free",
+    "url": "https://www.amazon.com/gp/video/storefront/?ie=UTF8&contentId=freetv",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "US Only"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Roku",
+    "url": "https://therokuchannel.roku.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "US Only"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "DarkRoom",
+    "url": "https://www.darkroom.film/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "US Only",
+     "Requires Sign-Up"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Fawesome",
+    "url": "https://fawesome.tv/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Sling",
+    "url": "https://watch.sling.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Live News",
+     "US Only"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/free",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "US Only"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Shout! TV",
+    "url": "https://shout-tv.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "US + CA Only",
+     "Auto-Next"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Kanopy",
+    "url": "https://kanopy.com/",
+    "mirrors": [
+     "https://www.hoopladigital.com/"
+    ],
+    "tags": [
+     "Movies",
+     "TV",
+     "US Only",
+     "Requires Library Card"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Found TV",
+    "url": "https://watch.foundtv.com/",
+    "mirrors": [],
+    "tags": [
+     "Found Footage Movies",
+     "Requires Sign-Up"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "YOW.tv",
+    "url": "https://yow.tv/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Indie"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Filmzie",
+    "url": "https://filmzie.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Cineverse",
+    "url": "https://streaming.cineverse.com/",
+    "mirrors": [],
+    "tags": [
+     "Persian Movies",
+     "TV w",
+     "English Subs"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "MotionBox",
+    "url": "https://omega.gg/MotionBox/",
+    "mirrors": [],
+    "tags": [
+     "Online Video Aggregation App"
+    ],
+    "group": "Video Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Videa",
+    "url": "https://videa.hu/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Video Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "TokyVideo",
+    "url": "https://www.tokyvideo.com/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Video Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Vanillo",
+    "url": "https://vanillo.tv/",
+    "mirrors": [
+     "https://discord.com/invite/cVWA4C6KHK"
+    ],
+    "tags": [],
+    "group": "Video Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "DeafVideo",
+    "url": "https://www.deafvideo.tv/",
+    "mirrors": [],
+    "tags": [
+     "ASL Vlogs + Videos",
+     "YouTube Style Site for Deaf Content"
+    ],
+    "group": "Video Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "PirateXplay",
+    "url": "https://piratexplay.cc/home",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies",
+     "Anime"
+    ],
+    "group": "Cartoon Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Red Bull TV",
+    "url": "https://www.redbull.tv/",
+    "mirrors": [],
+    "tags": [
+     "Full Red Bull TV Episodes",
+     "Movies"
+    ],
+    "group": "TV Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Einthusan",
+    "url": "https://einthusan.tv/intro/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "VPN May Be Required"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "KissAsian",
+    "url": "https://kissasian.com.gr/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "KissKH",
+    "url": "https://kisskh.ovh/",
+    "mirrors": [
+     "https://kisskh.id/",
+     "https://kisskh.is/",
+     "https://kisskh.club/"
+    ],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "KissBae",
+    "url": "https://kissbae.com/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "DramaNice",
+    "url": "https://dramanice.boo/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Dramahood",
+    "url": "https://dramahood.mom/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "KissNeo",
+    "url": "https://kissneo.co/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "MyAsianTV",
+    "url": "https://myasiantv.com.bz/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Asiaflix",
+    "url": "https://asiaflix.net/",
+    "mirrors": [
+     "https://asiaflix.in/"
+    ],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Vidbox",
+    "url": "https://vidbox.wtf/asian-drama",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "KissKH.dk",
+    "url": "https://kisskh.dk/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AsianCrush",
+    "url": "https://www.asiancrush.com/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "National Film Preservation Foundation",
+    "url": "https://www.filmpreservation.org/preserved-films/screening-room",
+    "mirrors": [],
+    "tags": [],
+    "group": "Classics / Public Domain",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Historic Films",
+    "url": "https://www.filmpreservation.org/",
+    "mirrors": [
+     "https://www.historicfilms.com/"
+    ],
+    "tags": [
+     "Historic",
+     "Preserved Films"
+    ],
+    "group": "Classics / Public Domain",
+    "pick": false,
+    "index": false,
+    "note": "primary https://www.historicfilms.com/ answered 403; using this mirror instead"
+   },
+   {
+    "name": "Cinetimes",
+    "url": "https://cinetimes.org/en/",
+    "mirrors": [],
+    "tags": [
+     "Free Classic Films",
+     "Streaming Links"
+    ],
+    "group": "Classics / Public Domain",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Public Domain Movies",
+    "url": "https://publicdomainmovie.net/",
+    "mirrors": [],
+    "tags": [
+     "Public Domain Films"
+    ],
+    "group": "Classics / Public Domain",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "RetroFlix",
+    "url": "https://retroflix.org/",
+    "mirrors": [
+     "https://nukkard.com/"
+    ],
+    "tags": [
+     "Classic Films"
+    ],
+    "group": "Classics / Public Domain",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Wu Tang Collection",
+    "url": "https://www.thewutangcollection.com/",
+    "mirrors": [],
+    "tags": [
+     "Classic Martial Arts Films"
+    ],
+    "group": "Classics / Public Domain",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Old Timey Computer Show",
+    "url": "https://otcs.minuspoint.com/schedule.html",
+    "mirrors": [],
+    "tags": [
+     "Live Retro Computer",
+     "Game Media Streams"
+    ],
+    "group": "Classics / Public Domain",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "The Classic Movies",
+    "url": "https://www.the-classic-movies.com/",
+    "mirrors": [],
+    "tags": [
+     "Classic Films"
+    ],
+    "group": "Classics / Public Domain",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "European Film Gateway",
+    "url": "https://www.europeanfilmgateway.eu/",
+    "mirrors": [],
+    "tags": [
+     "European Film Archive"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Eastern European Movies",
+    "url": "https://easterneuropeanmovies.com/",
+    "mirrors": [],
+    "tags": [
+     "Eastern European Film Archive"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "BFIPlayer",
+    "url": "https://player.bfi.org.uk/free",
+    "mirrors": [
+     "https://player.bfi.org.uk/search/free?q=&availability=1",
+     "https://www.bfi.org.uk/bfi-national-archive"
+    ],
+    "tags": [
+     "British Film Institute",
+     "Requires UK VPN (windscribe)",
+     "Turn Off Adblock",
+     "Use Incog",
+     "Clear Cache"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "British Pathé",
+    "url": "http://www.colonialfilm.org.uk/",
+    "mirrors": [
+     "https://www.britishpathe.com/"
+    ],
+    "tags": [
+     "British Video Archives"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false,
+    "note": "primary https://www.britishpathe.com/ answered 403; using this mirror instead"
+   },
+   {
+    "name": "nfb.ca",
+    "url": "https://www.nfb.ca/",
+    "mirrors": [],
+    "tags": [
+     "Canadian Film Archive"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "NGA Taonga",
+    "url": "https://www.nzonscreen.com/",
+    "mirrors": [
+     "https://www.ngataonga.org.nz/search-use-collection/search/"
+    ],
+    "tags": [
+     "New Zealand's Audiovisual Archives"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false,
+    "note": "primary https://www.ngataonga.org.nz/search-use-collection/search/ answered 000; using this mirror instead"
+   },
+   {
+    "name": "NLS",
+    "url": "https://www.nls.uk/",
+    "mirrors": [
+     "https://movingimage.nls.uk/"
+    ],
+    "tags": [
+     "Scottish Film & Video Archive"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Northern Ireland Screen",
+    "url": "https://digitalfilmarchive.net/",
+    "mirrors": [
+     "https://ifiarchiveplayer.ie/"
+    ],
+    "tags": [
+     "Irish Film Archives"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "TexasArchive",
+    "url": "https://texasarchive.org/",
+    "mirrors": [],
+    "tags": [
+     "Texas Film Archive"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Chicago Film Archives",
+    "url": "https://www.chicagofilmarchives.org/",
+    "mirrors": [],
+    "tags": [
+     "Chicago Film Archive"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "IndianCine",
+    "url": "https://indiancine.ma/",
+    "mirrors": [],
+    "tags": [
+     "Indian Film Archive"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Platfo Filmo",
+    "url": "https://filmo.platfo.es/pages/home",
+    "mirrors": [],
+    "tags": [
+     "Spanish Film Archives"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Stiftung imai",
+    "url": "https://stiftung-imai.de/",
+    "mirrors": [
+     "https://digitaler-lesesaal.bundesarchiv.de/en",
+     "https://www.filmportal.de/en/videos"
+    ],
+    "tags": [
+     "German Video Archives"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "RussianFilmHub",
+    "url": "https://russianfilmhub.com/",
+    "mirrors": [],
+    "tags": [
+     "Russian Films"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Cinemata",
+    "url": "https://cinemata.org/",
+    "mirrors": [],
+    "tags": [
+     "Asia-Pacific Social Films"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Austrian Film Museum",
+    "url": "https://www.filmmuseum.at/jart/prj3/filmmuseum/main.jart?rel=en",
+    "mirrors": [],
+    "tags": [
+     "Austrian Film Archive"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "The Travel Film Archive",
+    "url": "https://travelfilmarchive.com/",
+    "mirrors": [],
+    "tags": [
+     "Archival Travel Footage"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "DVIDS",
+    "url": "https://www.dvidshub.net/",
+    "mirrors": [
+     "https://x.com/DVIDSHub",
+     "https://www.defenceimagery.mod.uk/",
+     "https://images.defence.gov.au/assets/"
+    ],
+    "tags": [
+     "Military Video Archives"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false
+   }
+  ],
+  "tv": [
+   {
+    "name": "Bingr",
+    "url": "https://bingr.one/",
+    "mirrors": [],
+    "tags": [],
+    "group": "",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Atlantic",
+    "url": "https://atlantic.bz/",
+    "mirrors": [
+     "https://fprime.at/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "ShuttleTV",
+    "url": "https://shuttletv.pk/",
+    "mirrors": [
+     "https://shuttletv.me/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "SweetFox",
+    "url": "https://sweetfox.st/",
+    "mirrors": [
+     "http://sweetfox.app/",
+     "https://111flix.net/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "FlyStream",
+    "url": "https://flystream.net/",
+    "mirrors": [
+     "https://flystream.pk/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "CineLite",
+    "url": "https://cinelite.xyz/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Vivarium",
+    "url": "https://vivarium.st/",
+    "mirrors": [
+     "https://vivarium.cx/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "ArrowTV",
+    "url": "https://arrowtv.net/",
+    "mirrors": [
+     "https://arrowtv.st/",
+     "https://www.cinezo.st/",
+     "https://www.flikhub.net/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Cinejoy",
+    "url": "https://cinejoy.pk/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Movy",
+    "url": "https://www.movy.sx/",
+    "mirrors": [
+     "http://www.racz.to"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Vumeto",
+    "url": "https://vumeto.live/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "7Movies",
+    "url": "https://7movies.ws/",
+    "mirrors": [
+     "https://7movies.ac/",
+     "https://7shows.st/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Catflix",
+    "url": "https://catflix.mov/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "MeowTV",
+    "url": "https://meowtv.ru/",
+    "mirrors": [
+     "https://flickystream.mov/"
+    ],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Flixer",
+    "url": "https://flixer.gd",
+    "mirrors": [
+     "https://flixer.cx/",
+     "https://hexa.su/"
+    ],
+    "tags": [
+     "1080p",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Ghostflix",
+    "url": "https://ghostflix.st/",
+    "mirrors": [
+     "https://redflix.st/",
+     "https://redflix.ac/"
+    ],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "dulo",
+    "url": "https://dulo.mov/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "BingeBang",
+    "url": "https://bingebang.sx/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Chillflix",
+    "url": "https://chillflix.lol/",
+    "mirrors": [
+     "https://toflix.co/",
+     "https://vuflix.co/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "moanatv.",
+    "url": "https://lfmx.app/",
+    "mirrors": [
+     "https://moanatv.live/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Reelix",
+    "url": "https://reelix.ac/",
+    "mirrors": [
+     "https://coreflix.tv/"
+    ],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Basement",
+    "url": "https://basement.rest/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "P-Stream Forks",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Aether",
+    "url": "https://aether.st/",
+    "mirrors": [
+     "https://aether.cx/",
+     "https://aether.ist/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "P-Stream Forks",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Cno",
+    "url": "https://cno.to/",
+    "mirrors": [
+     "https://beta.cno.to/",
+     "https://fli.cx/"
+    ],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "LE MOVIE",
+    "url": "https://lemovie.site/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "EE3",
+    "url": "https://ee3.me/",
+    "mirrors": [
+     "https://rips.cc/"
+    ],
+    "tags": [
+     "1080p",
+     "Pop up + Redirect Free",
+     "Invite Codes: mpgh or 1hack",
+     "Requires Sign-Up"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "PressPlay",
+    "url": "https://pressplayz.top/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "External Subs"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "1Waves",
+    "url": "http://1waves.gd/",
+    "mirrors": [
+     "https://www.1flex.org/",
+     "https://www.1tube.org/"
+    ],
+    "tags": [
+     "8 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "AniCine",
+    "url": "https://anicine.live/",
+    "mirrors": [],
+    "tags": [
+     "11 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Primeshows",
+    "url": "https://www.primeshows.org/",
+    "mirrors": [
+     "https://netshows.xyz/",
+     "https://youshows.org/"
+    ],
+    "tags": [
+     "9 Sources",
+     "Ad-Toggle"
+    ],
+    "group": "Multi-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "ZetMoon",
+    "url": "https://zetmoon.live/",
+    "mirrors": [],
+    "tags": [
+     "39 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Fireflix",
+    "url": "https://fireflix4.pages.dev/",
+    "mirrors": [],
+    "tags": [
+     "7 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Plex",
+    "url": "https://watch.plex.tv/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "720p"
+    ],
+    "group": "Free w/ Ads",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Pluto",
+    "url": "https://pluto.tv/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "720p"
+    ],
+    "group": "Free w/ Ads",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "WCO",
+    "url": "https://www.wco.tv/",
+    "mirrors": [
+     "https://www.wcostream.tv/",
+     "https://www.wcoforever.net/",
+     "https://www.wcoflix.tv",
+     "https://www.wcoanimesub.tv/",
+     "https://www.wcoanimedub.tv/"
+    ],
+    "tags": [
+     "TV",
+     "Movies",
+     "Anime"
+    ],
+    "group": "Cartoon Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Best Series",
+    "url": "https://bstsrs.in/",
+    "mirrors": [
+     "https://topsrs.day/",
+     "https://srstop.link/"
+    ],
+    "tags": [
+     "TV",
+     "3rd Party Hosts"
+    ],
+    "group": "TV Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "NOXX",
+    "url": "https://noxx.gg/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "3rd Party Hosts"
+    ],
+    "group": "TV Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "DramaHQ",
+    "url": "https://dramahq.tv/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Sleepy",
+    "url": "https://sleepy.lat/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Bingr",
+    "url": "https://bingr.st/home",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "M-Zone",
+    "url": "https://m-zone.cc/",
+    "mirrors": [
+     "https://m-zone.org/"
+    ],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "ThugTV",
+    "url": "https://thugtv.st",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Reeflix",
+    "url": "https://reeflix.st/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Movie Night",
+    "url": "https://movienig.ht/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "MovieBite",
+    "url": "https://moviebite.org/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "SvStream",
+    "url": "https://svstream.cc/",
+    "mirrors": [
+     "https://nomorflix.cc/",
+     "https://diostream.cc/"
+    ],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Moonflix",
+    "url": "https://moonflix.website/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Cinema (BZ)",
+    "url": "https://cinema.army/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "TaroFlix",
+    "url": "https://taroflix.net/",
+    "mirrors": [
+     "https://cinetaro.to/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Plyx",
+    "url": "https://plyx.cc/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Zenox",
+    "url": "https://zenox.lol/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Nexa",
+    "url": "https://nexa.mov/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "4Movie",
+    "url": "https://4movie.in/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Ad-Toggle",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Freekz",
+    "url": "https://freekz.to/",
+    "mirrors": [
+     "https://zxcstream.com/"
+    ],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "watched",
+    "url": "https://watched.cx/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "RIVO",
+    "url": "https://rivo.st/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "GreyBox",
+    "url": "https://greyboxtv.duckdns.org",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Bowd",
+    "url": "https://bowdtv.com/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "CinemaOS",
+    "url": "https://cinemaos.in",
+    "mirrors": [
+     "https://cinemaos.live/",
+     "https://cinemaos.tech/",
+     "https://cinemaos.me"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false,
+    "note": "primary https://cinemaos.live/ answered 403; using this mirror instead"
+   },
+   {
+    "name": "Kaizoku",
+    "url": "https://kaizoku.site/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "driftly",
+    "url": "https://driftly.live/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "VaultPlayer",
+    "url": "https://vaultplayer.co.uk/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "VidPlay",
+    "url": "https://vidplay.to/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "PFlix",
+    "url": "https://pflix.net/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Tonitrus",
+    "url": "https://tonitrus.online/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "HiveX",
+    "url": "https://hivex.stream/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Nxsha",
+    "url": "https://web.nxsha.app/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "cineruv",
+    "url": "https://cineruv.website/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "CineBros",
+    "url": "https://cinebros.net/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "MovieNerds",
+    "url": "https://movienerds.site/",
+    "mirrors": [
+     "https://vidflix.live/",
+     "https://movieplex.online/"
+    ],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Smashystream",
+    "url": "https://smashystream.xyz/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "NOVA",
+    "url": "https://novahd.cc/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Zoryva X",
+    "url": "https://zoryva.me/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "frameXTV",
+    "url": "https://framextv.cc/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "NetPlay",
+    "url": "https://netplayz.icu/",
+    "mirrors": [
+     "https://cinelove.live/"
+    ],
+    "tags": [
+     "1080p",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Kofi",
+    "url": "https://kofi.mov/",
+    "mirrors": [],
+    "tags": [
+     "720p"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Youplex",
+    "url": "https://youplex.site/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "All About Movies",
+    "url": "https://allaboutmovies.pages.dev/",
+    "mirrors": [],
+    "tags": [
+     "1080p"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "kstream",
+    "url": "https://kdesa.stream/",
+    "mirrors": [
+     "https://kdesa.app/"
+    ],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs"
+    ],
+    "group": "P-Stream Forks",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Cinefork",
+    "url": "https://cinefork.net/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "P-Stream Forks",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "FMFAU",
+    "url": "https://fmfau.com/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "External Subs",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "P-Stream Forks",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "StreamWatch",
+    "url": "https://streamwatch.online/",
+    "mirrors": [
+     "https://pstream.site/"
+    ],
+    "tags": [
+     "1080p",
+     "External Subs"
+    ],
+    "group": "P-Stream Forks",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "StreamingUnity",
+    "url": "https://streamingunity.day/",
+    "mirrors": [],
+    "tags": [
+     "720p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "ShowBox",
+    "url": "https://www.showbox.media/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Popup + Redirect Free",
+     "Use"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Abibli",
+    "url": "https://abibli.com/",
+    "mirrors": [],
+    "tags": [
+     "720p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Filmo",
+    "url": "https://filmo.to/",
+    "mirrors": [],
+    "tags": [
+     "720p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Play4u",
+    "url": "https://play4u.org/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "OnionPlay",
+    "url": "https://onionplay.ae/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Switch to Dedicated First Player"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AZMovies",
+    "url": "https://azmovies.to/",
+    "mirrors": [],
+    "tags": [
+     "720p",
+     "External Subs",
+     "Some 3rd Party Hosts"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Levidia",
+    "url": "https://www.levidia.ch/",
+    "mirrors": [
+     "https://supernova.to/",
+     "https://ww1.goojara.to/"
+    ],
+    "tags": [
+     "720p"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "SubSL",
+    "url": "https://subsl.top/",
+    "mirrors": [],
+    "tags": [
+     "1080p"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "PrimeWire",
+    "url": "https://www.primewire.mov/",
+    "mirrors": [
+     "https://primewire.zip/",
+     "https://primewire.pw/"
+    ],
+    "tags": [
+     "1080p",
+     "Mostly 3rd Party Hosts"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "YesMovie",
+    "url": "https://ww1.yesmovies.ag/",
+    "mirrors": [],
+    "tags": [
+     "720p"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "HollyMovieHD",
+    "url": "https://novamovie.net/",
+    "mirrors": [
+     "https://hollymoviehd.cc/",
+     "https://yeshd.net/",
+     "https://nmovies.cc/"
+    ],
+    "tags": [
+     "1080p"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false,
+    "note": "primary https://hollymoviehd.cc/ answered 403; using this mirror instead"
+   },
+   {
+    "name": "Downloads-Anymovies",
+    "url": "https://www.downloads-anymovies.co/",
+    "mirrors": [],
+    "tags": [
+     "1080p"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "MovieBox",
+    "url": "https://movieboxonline.net",
+    "mirrors": [
+     "https://officialmoviebox.com/",
+     "https://123moviesfree.club/",
+     "https://netnaija.film",
+     "https://m2box.org/"
+    ],
+    "tags": [
+     "1080p",
+     "Popup + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "LookMovie",
+    "url": "https://lookmovie2.to/",
+    "mirrors": [
+     "https://lookmovie2.la/",
+     "https://lookmovie0.to/",
+     "https://lookmovie4.to/",
+     "https://lookmovie5.to/",
+     "https://lookmovie6.to/"
+    ],
+    "tags": [
+     "480p",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Fusion Movies",
+    "url": "https://www4.fusionmovies.to/",
+    "mirrors": [],
+    "tags": [
+     "480p"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "TonkaCine",
+    "url": "https://tonkacine.watch/",
+    "mirrors": [],
+    "tags": [
+     "9 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AuroraScreen",
+    "url": "https://www.aurorascreen.mov/",
+    "mirrors": [
+     "https://www.aurorascreen.org/"
+    ],
+    "tags": [
+     "4 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Vidbox",
+    "url": "https://vidbox.wtf/",
+    "mirrors": [
+     "https://cinehd.vc/"
+    ],
+    "tags": [
+     "46 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "CandleStream",
+    "url": "https://candlestream.xyz/#home",
+    "mirrors": [],
+    "tags": [
+     "21 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "HydraHD",
+    "url": "https://hydrahd.gd/",
+    "mirrors": [
+     "https://hydrahd.com/"
+    ],
+    "tags": [
+     "13 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "HDToday",
+    "url": "https://hdtoday.com.tr/",
+    "mirrors": [],
+    "tags": [
+     "38 Sources",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Cineshine",
+    "url": "https://cineshine.org/",
+    "mirrors": [],
+    "tags": [
+     "38 Sources",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Comvie",
+    "url": "https://comvie.lol/",
+    "mirrors": [],
+    "tags": [
+     "39 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Youflex",
+    "url": "https://youflex.top/",
+    "mirrors": [],
+    "tags": [
+     "30 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Heartive",
+    "url": "https://heartivewatch.pages.dev/",
+    "mirrors": [],
+    "tags": [
+     "12 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Flyflix",
+    "url": "https://flyflix.app/",
+    "mirrors": [],
+    "tags": [
+     "23 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "WatchSeries",
+    "url": "https://watchseries.bar/",
+    "mirrors": [
+     "https://watchseries.show/"
+    ],
+    "tags": [
+     "8 Sources",
+     "Ad-Toggle"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Flixvo",
+    "url": "https://flixvo.fun/",
+    "mirrors": [
+     "https://flixvo.pro/"
+    ],
+    "tags": [
+     "30 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false,
+    "note": "primary https://flixvo.pro/ answered 403; using this mirror instead"
+   },
+   {
+    "name": "Bingeflix",
+    "url": "https://bingeflix.tv/",
+    "mirrors": [],
+    "tags": [
+     "11 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "StreameX",
+    "url": "https://streamex.ws/",
+    "mirrors": [
+     "https://streamex.hn/"
+    ],
+    "tags": [
+     "15 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false,
+    "note": "primary https://streamex.hn/ answered 503; using this mirror instead"
+   },
+   {
+    "name": "Pawflix",
+    "url": "https://pawflix.foo.ng/",
+    "mirrors": [],
+    "tags": [
+     "41 Sources",
+     "Redirect + Popup Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "CinebyTV",
+    "url": "https://cinebytv.com",
+    "mirrors": [],
+    "tags": [
+     "16 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "FishyStream",
+    "url": "https://fishystream-app.pages.dev/",
+    "mirrors": [],
+    "tags": [
+     "24 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "TVids",
+    "url": "https://www.tvids.to/",
+    "mirrors": [
+     "https://www.tvids.net/",
+     "https://watch-tvseries.net/",
+     "https://tvids.me/"
+    ],
+    "tags": [
+     "11 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Movies To Watch",
+    "url": "https://www.moviestowatch.top/",
+    "mirrors": [],
+    "tags": [
+     "25 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "WatchOrbit",
+    "url": "https://watchorbit.me/",
+    "mirrors": [],
+    "tags": [
+     "51 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Moviepire",
+    "url": "https://moviepire.ru/",
+    "mirrors": [
+     "https://phland.org/"
+    ],
+    "tags": [
+     "38 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Ev01",
+    "url": "https://ev01.ws/",
+    "mirrors": [],
+    "tags": [
+     "54 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Warflix",
+    "url": "https://warflix.im/",
+    "mirrors": [],
+    "tags": [
+     "29 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "FlixFusion",
+    "url": "https://flixfusion.cyou/",
+    "mirrors": [],
+    "tags": [
+     "40 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "PopcornFlix",
+    "url": "https://popcornflix.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Prime Video Free",
+    "url": "https://www.amazon.com/gp/video/storefront/?ie=UTF8&contentId=freetv",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "US Only"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Roku",
+    "url": "https://therokuchannel.roku.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "US Only"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "DarkRoom",
+    "url": "https://www.darkroom.film/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "US Only",
+     "Requires Sign-Up"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Fawesome",
+    "url": "https://fawesome.tv/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Sling",
+    "url": "https://watch.sling.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Live News",
+     "US Only"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Fandango",
+    "url": "https://athome.fandango.com/content/browse/free",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "US Only"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Shout! TV",
+    "url": "https://shout-tv.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "US + CA Only",
+     "Auto-Next"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Kanopy",
+    "url": "https://kanopy.com/",
+    "mirrors": [
+     "https://www.hoopladigital.com/"
+    ],
+    "tags": [
+     "Movies",
+     "TV",
+     "US Only",
+     "Requires Library Card"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "BYUtv",
+    "url": "https://www.byutv.org/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Family-Friendly"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "YOW.tv",
+    "url": "https://yow.tv/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Indie"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Filmzie",
+    "url": "https://filmzie.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Cineverse",
+    "url": "https://streaming.cineverse.com/",
+    "mirrors": [],
+    "tags": [
+     "Persian Movies",
+     "TV w",
+     "English Subs"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "PirateXplay",
+    "url": "https://piratexplay.cc/home",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies",
+     "Anime"
+    ],
+    "group": "Cartoon Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "FunnierMoments",
+    "url": "https://www.funniermoments.net/",
+    "mirrors": [],
+    "tags": [
+     "TV"
+    ],
+    "group": "Cartoon Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "MegaCartoons",
+    "url": "https://www.megacartoons.net/",
+    "mirrors": [],
+    "tags": [
+     "TV"
+    ],
+    "group": "Cartoon Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "B98",
+    "url": "https://www.b98.tv/home/",
+    "mirrors": [],
+    "tags": [
+     "Classic",
+     "TV"
+    ],
+    "group": "Cartoon Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "ToonTales",
+    "url": "https://www.toontales.net/",
+    "mirrors": [],
+    "tags": [
+     "Classic",
+     "TV"
+    ],
+    "group": "Cartoon Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "SuperCartoons",
+    "url": "https://www.supercartoons.net/",
+    "mirrors": [],
+    "tags": [
+     "Classic",
+     "TV"
+    ],
+    "group": "Cartoon Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Eddvault",
+    "url": "https://eddvault.notion.site/Eddvault-3b7700da57bd4d429b927c1733ccb772",
+    "mirrors": [],
+    "tags": [
+     "Eddsworld Content Archive"
+    ],
+    "group": "Cartoon Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AZ Series",
+    "url": "https://azseries.org/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "3rd Party Hosts"
+    ],
+    "group": "TV Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "DisneyNOW",
+    "url": "https://disneynow.com/",
+    "mirrors": [],
+    "tags": [
+     "Full Disney Episodes",
+     "US Only"
+    ],
+    "group": "TV Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Red Bull TV",
+    "url": "https://www.redbull.tv/",
+    "mirrors": [],
+    "tags": [
+     "Full Red Bull TV Episodes",
+     "Movies"
+    ],
+    "group": "TV Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "SFBTV",
+    "url": "https://diva.sfsu.edu/collections/sfbatv",
+    "mirrors": [],
+    "tags": [
+     "San Francisco TV Archive"
+    ],
+    "group": "TV Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AwardStreams",
+    "url": "https://awardstreams.pages.dev/",
+    "mirrors": [],
+    "tags": [
+     "Live Award Show Replays"
+    ],
+    "group": "TV Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "The Silent Library",
+    "url": "https://thesilentlibrary.com/",
+    "mirrors": [],
+    "tags": [
+     "Japanese Game Shows"
+    ],
+    "group": "TV Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "MyRM",
+    "url": "https://myrunningman.com/",
+    "mirrors": [],
+    "tags": [
+     "My Running Man Episodes"
+    ],
+    "group": "TV Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "TWC Classics",
+    "url": "https://twcclassics.com/",
+    "mirrors": [],
+    "tags": [
+     "Weather Channel Replays"
+    ],
+    "group": "TV Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Parade TV",
+    "url": "https://taylor.fyi/parade/",
+    "mirrors": [],
+    "tags": [
+     "Macy's Thanksgiving Day Parade Archive (1924 to Now)"
+    ],
+    "group": "TV Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Einthusan",
+    "url": "https://einthusan.tv/intro/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "VPN May Be Required"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "KissAsian",
+    "url": "https://kissasian.com.gr/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "KissKH",
+    "url": "https://kisskh.ovh/",
+    "mirrors": [
+     "https://kisskh.id/",
+     "https://kisskh.is/",
+     "https://kisskh.club/"
+    ],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "KissBae",
+    "url": "https://kissbae.com/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "DramaNice",
+    "url": "https://dramanice.boo/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Dramahood",
+    "url": "https://dramahood.mom/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "KissNeo",
+    "url": "https://kissneo.co/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "MyAsianTV",
+    "url": "https://myasiantv.com.bz/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Asiaflix",
+    "url": "https://asiaflix.net/",
+    "mirrors": [
+     "https://asiaflix.in/"
+    ],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Vidbox",
+    "url": "https://vidbox.wtf/asian-drama",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "KissKH.dk",
+    "url": "https://kisskh.dk/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AsianCrush",
+    "url": "https://www.asiancrush.com/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "DramaFren",
+    "url": "https://dramafren.org/",
+    "mirrors": [],
+    "tags": [
+     "Vertical Dramas",
+     "Mini-Series"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "EverythingMoe",
+    "url": "https://everythingmoe.com/section/drama",
+    "mirrors": [],
+    "tags": [
+     "Index"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": true
+   }
+  ],
+  "sports": [
+   {
+    "name": "NTV",
+    "url": "https://ntv.st/",
+    "mirrors": [
+     "https://ntvs.cx/"
+    ],
+    "tags": [
+     "TV",
+     "Sports",
+     "Aggregator"
+    ],
+    "group": "Live TV",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "zlive",
+    "url": "https://zlive.st/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "StreamSports99",
+    "url": "https://streamsports99.is/live-tv",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "DaddyLive TV",
+    "url": "https://thedaddy.li/",
+    "mirrors": [
+     "https://daddylive.pk/"
+    ],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "EasyWebTV",
+    "url": "https://zhangboheng.github.io/Easy-Web-TV-M3u8/routes/tv.html",
+    "mirrors": [
+     "https://iptv-web.app/"
+    ],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "SportsBite TV",
+    "url": "https://sportsbite.org/channels",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "TimStreams",
+    "url": "https://tim-streams.com/",
+    "mirrors": [
+     "https://timstreams.co.rw/"
+    ],
+    "tags": [
+     "Live Events"
+    ],
+    "group": "Live Sports",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "StreamCorner",
+    "url": "https://strmcrnr.st/",
+    "mirrors": [
+     "https://streamcorner.foo/",
+     "https://streamcorner.cloud/",
+     "https://streamcorner.fun/",
+     "https://beacons.ai/streamcorner"
+    ],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "StreamFree",
+    "url": "https://strmfree.pk/",
+    "mirrors": [
+     "https://strmfree.st/",
+     "https://streamfree.top/",
+     "https://strmfree.link/"
+    ],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "PPV.ST",
+    "url": "https://ppv.st/",
+    "mirrors": [
+     "https://ppv.tj",
+     "https://ppv.rw/",
+     "https://ppv.ms/",
+     "https://ppv.bi/",
+     "https://ppvs.pk/",
+     "https://ppv.ug/"
+    ],
+    "tags": [
+     "Live Events"
+    ],
+    "group": "Live Sports",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "SportsBite",
+    "url": "https://sportsbite.org/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Basketball Video",
+    "url": "https://basketball-video.com/",
+    "mirrors": [],
+    "tags": [
+     "Basketball Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Footballia",
+    "url": "https://footballia.net/",
+    "mirrors": [
+     "https://footballia.eu/"
+    ],
+    "tags": [
+     "Classic Football Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Watch-Wrestling.eu",
+    "url": "https://watch-wrestling.eu/",
+    "mirrors": [],
+    "tags": [
+     "MMA",
+     "Wrestling Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "1Max",
+    "url": "https://1max.top/",
+    "mirrors": [
+     "https://realfight.top/"
+    ],
+    "tags": [
+     "MMA",
+     "Wrestling",
+     "Boxing Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Nascar Classics",
+    "url": "https://classics.nascar.com/",
+    "mirrors": [],
+    "tags": [
+     "Nascar Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "FullRaces",
+    "url": "https://fullraces.com/",
+    "mirrors": [],
+    "tags": [
+     "Motorsport Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "kool.to",
+    "url": "https://kool.ws/",
+    "mirrors": [
+     "https://huhu.to/",
+     "https://vavoo.to/",
+     "https://oha.to/"
+    ],
+    "tags": [
+     "TV",
+     "Sports",
+     "European"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Live24",
+    "url": "https://livelive24.com/",
+    "mirrors": [
+     "https://livelive24.st/"
+    ],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "1TUbe",
+    "url": "https://www.1tube.org/live-tv",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "TVNow",
+    "url": "https://tvnow.st/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Matchora",
+    "url": "https://matchora.st/channels",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "DamiTV",
+    "url": "https://damitv.st/livetv",
+    "mirrors": [
+     "https://ondemand.st/",
+     "https://www.90minutes.pro/",
+     "https://ondemand.to"
+    ],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Pluto",
+    "url": "https://pluto.tv/live-tv",
+    "mirrors": [
+     "https://app-lgwebos.pluto.tv/live-tv"
+    ],
+    "tags": [
+     "TV",
+     "Sports",
+     "US Only"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "FreeTVGarden",
+    "url": "https://freetvgarden.com/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports",
+     "Globe Style"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "TV Explorer",
+    "url": "https://tvexplorer.live/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "PFlix Live",
+    "url": "https://pflix.net/live",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "CXtv",
+    "url": "https://www.cxtvlive.com/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "vipotv",
+    "url": "https://vipotv.com/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AuraSports",
+    "url": "https://aurasports.cfd/",
+    "mirrors": [
+     "https://aurasports.xyz/"
+    ],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "StreamSports99",
+    "url": "https://streamsports99.is",
+    "mirrors": [
+     "https://streamsports99.website/",
+     "https://streamsports99.is/vpns"
+    ],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Matchora",
+    "url": "https://matchora.st/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "WatchSports(su)",
+    "url": "https://watchsports.su/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "BINTV",
+    "url": "https://www.bintv.cc/",
+    "mirrors": [
+     "https://discord.com/invite/fp3EQjFAJQ"
+    ],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Strumyk",
+    "url": "https://strumyk.pk/",
+    "mirrors": [
+     "https://strims24.st/",
+     "https://strumyk.domains/"
+    ],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "RoxieStreams",
+    "url": "https://roxiestreams.su/",
+    "mirrors": [
+     "https://roxiestreams.info/",
+     "https://roxiestreams.biz/",
+     "https://roxiestreams.cc/"
+    ],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Futbol-X",
+    "url": "https://www.futbol-x.xyz/",
+    "mirrors": [
+     "https://www.futbol-x.top/"
+    ],
+    "tags": [
+     "Live Events"
+    ],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "NTV",
+    "url": "https://ntv.cx/",
+    "mirrors": [
+     "https://ntvs.cx/"
+    ],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "LiveTV",
+    "url": "https://livetv.sx/enx/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "ScoreZone TV",
+    "url": "https://scorezone.cv/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Reedstreams",
+    "url": "https://reedstreams.pk/",
+    "mirrors": [
+     "https://reedstreams.st/"
+    ],
+    "tags": [
+     "Stream Aggregator"
+    ],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "StreamEast",
+    "url": "https://status.streamea.st/",
+    "mirrors": [
+     "https://streameast.ga/",
+     "https://streameast.ph/",
+     "https://www.streameast.cf/",
+     "https://www.streameast.ch/",
+     "https://v2.streameast.ga/",
+     "https://www.streameast.fi/",
+     "https://v5.gostreameast.link/"
+    ],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false,
+    "note": "primary https://streameast.ga/ answered 403; using this mirror instead"
+   },
+   {
+    "name": "DaddyLiveHD",
+    "url": "https://daddylive.mov/",
+    "mirrors": [
+     "https://daddylive.app/",
+     "https://daddylive.li/",
+     "https://rentry.co/daddylivehd"
+    ],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "TotalSportek",
+    "url": "https://totalsport-ek.st/",
+    "mirrors": [
+     "https://sportsurges.st/",
+     "https://discord.com/invite/mdEsarNMyF"
+    ],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "FSL",
+    "url": "https://freestreams-live1j.pk/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Streami",
+    "url": "https://streamic.st/",
+    "mirrors": [
+     "https://rentry.co/Streami"
+    ],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "SportOnTV",
+    "url": "https://sportontv.stream/",
+    "mirrors": [
+     "https://sotproxy.ext.io"
+    ],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "FalconStreams",
+    "url": "https://falconstreams.st/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "CricHD",
+    "url": "https://crichd.at/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "TheTVApp",
+    "url": "https://thetvapp.plus/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Rerace",
+    "url": "https://www.rerace.lol/sports/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "MainPortal66",
+    "url": "https://mainportal66.com/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "VIP Box Sports",
+    "url": "https://vipleague.li/",
+    "mirrors": [
+     "https://olympiclive.me/",
+     "https://fbstream.st/",
+     "https://rentry.co/vipbox-mirrors"
+    ],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "FawaNews",
+    "url": "http://www.fawanews.sc/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Baked.live",
+    "url": "https://baked.live/",
+    "mirrors": [],
+    "tags": [
+     "MMA",
+     "Wrestling"
+    ],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Guide TV",
+    "url": "https://guidetv.live/",
+    "mirrors": [],
+    "tags": [
+     "Football"
+    ],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "NBAMonster",
+    "url": "https://nbamonster.com/",
+    "mirrors": [],
+    "tags": [
+     "Basketball"
+    ],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "OnHockey",
+    "url": "https://onhockey.tv/",
+    "mirrors": [],
+    "tags": [
+     "Hockey"
+    ],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Pitsport",
+    "url": "https://pitsport.st/",
+    "mirrors": [],
+    "tags": [
+     "Motorsports"
+    ],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "RacingLap",
+    "url": "https://racinglap.net/",
+    "mirrors": [],
+    "tags": [
+     "Motorsports"
+    ],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "F1 Live",
+    "url": "https://flive.cc.cd/",
+    "mirrors": [],
+    "tags": [
+     "Motorsports"
+    ],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "NontonGP",
+    "url": "https://esp32.nontonx.com/",
+    "mirrors": [],
+    "tags": [
+     "Motorcycle Racing"
+    ],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Tiz-Cycling",
+    "url": "https://tiz-cycling.tv/",
+    "mirrors": [],
+    "tags": [
+     "Cycling"
+    ],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Sport Video Archive",
+    "url": "https://sport-video-archive.pages.dev/",
+    "mirrors": [
+     "https://sv-archive.surge.sh/"
+    ],
+    "tags": [
+     "Sports Replays",
+     "Download",
+     "Torrent"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Ahdaf-Kooora",
+    "url": "https://ahdaf-kooora.net/",
+    "mirrors": [],
+    "tags": [
+     "Sports Replays",
+     "Download",
+     "Use"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "ReplayZone",
+    "url": "https://replay-exc.pages.dev/",
+    "mirrors": [],
+    "tags": [
+     "Sports Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "SportsReplay",
+    "url": "https://watchreplay.net/",
+    "mirrors": [],
+    "tags": [
+     "Sports Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "NFL Video",
+    "url": "https://nfl-video.com/",
+    "mirrors": [
+     "https://nfl-replays.com/"
+    ],
+    "tags": [
+     "American Football Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "BasketballReplays",
+    "url": "https://basketballreplays.net/",
+    "mirrors": [],
+    "tags": [
+     "Basketball Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "MLBLive",
+    "url": "https://mlblive.net/",
+    "mirrors": [],
+    "tags": [
+     "Baseball Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Time Soccer TV",
+    "url": "https://timesoccertv.com/",
+    "mirrors": [],
+    "tags": [
+     "Football Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "SoccerFull",
+    "url": "https://soccerfull.net/",
+    "mirrors": [],
+    "tags": [
+     "Football Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "FullMatchShows",
+    "url": "https://fullmatchshows.com",
+    "mirrors": [],
+    "tags": [
+     "Football Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "HooFoot",
+    "url": "https://hoofoot.net/",
+    "mirrors": [],
+    "tags": [
+     "Football Highlights"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Sport Video",
+    "url": "https://www.sport-video.org.ua/",
+    "mirrors": [],
+    "tags": [
+     "Sports Replays",
+     "Torrents"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "MMA Replay All",
+    "url": "https://mmareplayall.com/",
+    "mirrors": [],
+    "tags": [
+     "MMA Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "WatchProWrestling",
+    "url": "https://watchprowrestling.store/",
+    "mirrors": [],
+    "tags": [
+     "MMA",
+     "Wrestling",
+     "Boxing Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "WatchWrestling.ae",
+    "url": "https://watchwrestling.ae/",
+    "mirrors": [],
+    "tags": [
+     "MMA",
+     "Wrestling Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AllWrestling24",
+    "url": "https://allwrestling24.com/",
+    "mirrors": [],
+    "tags": [
+     "MMA",
+     "Wrestling Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "PWrestling",
+    "url": "https://pwrestling.com/",
+    "mirrors": [],
+    "tags": [
+     "MMA",
+     "Wrestling Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "123Wrestling",
+    "url": "https://123wrestling.com/",
+    "mirrors": [],
+    "tags": [
+     "Wrestling Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "XWD",
+    "url": "https://xtreme-wrestling-downloads.com/",
+    "mirrors": [],
+    "tags": [
+     "Wrestling",
+     "Boxing Replays",
+     "Signup Required",
+     "Use"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AllTheBestFights",
+    "url": "https://www.allthebestfights.com/",
+    "mirrors": [],
+    "tags": [
+     "MMA",
+     "Boxing",
+     "Kickboxing Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "MotoMundo",
+    "url": "https://motomundo.net/",
+    "mirrors": [],
+    "tags": [
+     "Motorsports Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Rerace",
+    "url": "https://www.rerace.lol/",
+    "mirrors": [],
+    "tags": [
+     "Motorsports Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "NontonGP",
+    "url": "https://replay.nontonx.com/",
+    "mirrors": [],
+    "tags": [
+     "Motorcycle Racing Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Rugby24",
+    "url": "https://rugby24.net/",
+    "mirrors": [],
+    "tags": [
+     "Rugby Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Sportarr",
+    "url": "https://sportarr.net/",
+    "mirrors": [],
+    "tags": [
+     "Sports PVR for Torrents + Usenet"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false
+   }
+  ],
+  "anime": [
+   {
+    "name": "Bingr",
+    "url": "https://bingr.one/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "KotoPlay",
+    "url": "https://kotoplay.to/",
+    "mirrors": [
+     "https://animesuge.cz/"
+    ],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Re:ANIME",
+    "url": "https://reanime.cz/",
+    "mirrors": [
+     "https://reanime.wtf/",
+     "https://anidream.to/"
+    ],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Miruro",
+    "url": "https://miruro.cx",
+    "mirrors": [
+     "https://anivault.tv/"
+    ],
+    "tags": [
+     "Hard Subs",
+     "Soft Subs",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Gotaku",
+    "url": "https://gotaku.to/",
+    "mirrors": [
+     "https://gotaku.ch",
+     "https://gotaku.li"
+    ],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "MKissa",
+    "url": "https://mkissa.to/",
+    "mirrors": [
+     "https://allmanga.to/"
+    ],
+    "tags": [
+     "Sub",
+     "Dub"
+    ],
+    "group": "Anime Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Ani.pm",
+    "url": "https://anipm.pk/",
+    "mirrors": [
+     "https://ani.nz/",
+     "https://ani.vg/",
+     "https://anipm.tv/",
+     "https://ani.pm/"
+    ],
+    "tags": [
+     "Sub",
+     "Dub"
+    ],
+    "group": "Anime Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "AnimeX",
+    "url": "https://animex.one/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "AniLight",
+    "url": "https://anilight.live/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "NekoWatch",
+    "url": "https://nekowatch.xyz/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Anidap",
+    "url": "https://anidap.lol",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "AniXo",
+    "url": "https://anixo.live/",
+    "mirrors": [
+     "https://anixo.cfd/"
+    ],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Anistream",
+    "url": "https://anistream.one/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "WeebTube",
+    "url": "https://weebtube.cc/",
+    "mirrors": [
+     "https://jjba.lol/"
+    ],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "WCO",
+    "url": "https://www.wco.tv/",
+    "mirrors": [
+     "https://www.wcostream.tv/",
+     "https://www.wcoforever.net/",
+     "https://www.wcoflix.tv",
+     "https://www.wcoanimesub.tv/",
+     "https://www.wcoanimedub.tv/"
+    ],
+    "tags": [
+     "TV",
+     "Movies",
+     "Anime"
+    ],
+    "group": "Cartoon Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "PrimeWire",
+    "url": "https://www.primewire.mov/",
+    "mirrors": [
+     "https://primewire.zip/"
+    ],
+    "tags": [
+     "TV",
+     "Anime",
+     "Mostly 3rd Party Hosts"
+    ],
+    "group": "TV Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "JustAnime",
+    "url": "https://justanime.to/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "KickAssAnime",
+    "url": "https://kaa.lt/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Anime Nexus",
+    "url": "https://anime.nexus/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Zanix",
+    "url": "https://zanix.tr/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "anv",
+    "url": "https://anv.to/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "animeY",
+    "url": "https://animey.to/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Aniwave",
+    "url": "https://aniwaves.tv/",
+    "mirrors": [
+     "https://hianimes.ru/",
+     "https://123animehub.cc/"
+    ],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AniZone",
+    "url": "https://anizone.to/",
+    "mirrors": [],
+    "tags": [
+     "Sub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Lunar",
+    "url": "https://lunarx.to/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AniSnatch",
+    "url": "https://anisnatch.cz/",
+    "mirrors": [
+     "https://anisnatch.site/"
+    ],
+    "tags": [
+     "Sub",
+     "Dub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AnimeStream",
+    "url": "https://anime.uniquestream.net/",
+    "mirrors": [],
+    "tags": [
+     "Sub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AniGato",
+    "url": "https://anigato.lol/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "MeguAnimes",
+    "url": "https://meguanime.com/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "bAnime",
+    "url": "https://banime.top/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AniChan",
+    "url": "https://anichan.to/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AnimoTVSlash",
+    "url": "https://animotvslash.org/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Itasha",
+    "url": "https://itasha.live/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Yenime",
+    "url": "https://yenime.net/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "animeTVplus",
+    "url": "https://animetvplus.xyz/",
+    "mirrors": [
+     "https://anihosts.xyz/"
+    ],
+    "tags": [
+     "Sub",
+     "Dub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "2Dhive",
+    "url": "https://2dhive.com/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Anikura",
+    "url": "https://anikura.club/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AnimeParadise",
+    "url": "https://www.animeparadise.moe/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Anify",
+    "url": "https://anify.to/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Tsukuyomi",
+    "url": "https://tsukuyomi.tv/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Kyren",
+    "url": "https://kyren.moe/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "WatchAnimeX",
+    "url": "https://watchanimez.me/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Shonen",
+    "url": "https://shonen.to/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Tatakai",
+    "url": "https://tatakai.me/browse",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Aniclover",
+    "url": "https://aniclover.cc/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AnimeDex",
+    "url": "https://animedex.fun/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Enma",
+    "url": "https://www.enma.lol/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Anikage",
+    "url": "https://anikage.cc/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Pahenime",
+    "url": "https://pahenime.com/",
+    "mirrors": [],
+    "tags": [
+     "Sub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Yomi",
+    "url": "https://sakusaku.to/",
+    "mirrors": [
+     "https://yomi.to/"
+    ],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false,
+    "note": "primary https://yomi.to/ answered 403; using this mirror instead"
+   },
+   {
+    "name": "AniHQ",
+    "url": "https://anihq.cc/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "KoToTV",
+    "url": "https://kototv.to/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Zenbu",
+    "url": "https://zen-bu.cc/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Kawaii Anime",
+    "url": "https://kawaiianime.cc/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "9anime",
+    "url": "https://9animstv.to/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Kuroiru",
+    "url": "https://kuroiru.co/",
+    "mirrors": [
+     "https://www.reddit.com/r/StreamingAnime/",
+     "https://discord.com/invite/ys6NASYQSd",
+     "https://cse.google.com/cse?cx=006516753008110874046:vzcl7wcfhei"
+    ],
+    "tags": [
+     "Multi-Site Anime Search"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "LMANIME",
+    "url": "https://lmanime.com/",
+    "mirrors": [],
+    "tags": [
+     "Donghua",
+     "Sub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "DonghuaStream",
+    "url": "https://donghuastream.org/",
+    "mirrors": [],
+    "tags": [
+     "Donghua",
+     "Sub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "CKSub",
+    "url": "https://donghua4k.net/",
+    "mirrors": [],
+    "tags": [
+     "Donghua",
+     "Sub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AnimeKhor",
+    "url": "https://animekhor.org/",
+    "mirrors": [],
+    "tags": [
+     "Donghua",
+     "Sub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Crimson Subs",
+    "url": "https://crimsonfansubs.com/",
+    "mirrors": [],
+    "tags": [
+     "Donghua",
+     "Sub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "PirateXplay",
+    "url": "https://piratexplay.cc/home",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies",
+     "Anime"
+    ],
+    "group": "Cartoon Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "EverythingMoe",
+    "url": "https://everythingmoe.com/",
+    "mirrors": [],
+    "tags": [
+     "Anime Site Index"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": true
+   },
+   {
+    "name": "Wotaku",
+    "url": "https://wotaku.wiki/websites",
+    "mirrors": [],
+    "tags": [
+     "Anime Site Index"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": true
+   },
+   {
+    "name": "The Index",
+    "url": "https://theindex.moe/library/anime",
+    "mirrors": [],
+    "tags": [
+     "Anime Site Index"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": true
+   },
+   {
+    "name": "JustIndex",
+    "url": "https://justindex.cc/",
+    "mirrors": [],
+    "tags": [
+     "Anime Site Index"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": true
+   }
+  ],
+  "live": [
+   {
+    "name": "NTV",
+    "url": "https://ntv.st/",
+    "mirrors": [
+     "https://ntvs.cx/"
+    ],
+    "tags": [
+     "TV",
+     "Sports",
+     "Aggregator"
+    ],
+    "group": "Live TV",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "zlive",
+    "url": "https://zlive.st/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "StreamSports99",
+    "url": "https://streamsports99.is/live-tv",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "DaddyLive TV",
+    "url": "https://thedaddy.li/",
+    "mirrors": [
+     "https://daddylive.pk/"
+    ],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "EasyWebTV",
+    "url": "https://zhangboheng.github.io/Easy-Web-TV-M3u8/routes/tv.html",
+    "mirrors": [
+     "https://iptv-web.app/"
+    ],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "SportsBite TV",
+    "url": "https://sportsbite.org/channels",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "kool.to",
+    "url": "https://kool.ws/",
+    "mirrors": [
+     "https://huhu.to/",
+     "https://vavoo.to/",
+     "https://oha.to/"
+    ],
+    "tags": [
+     "TV",
+     "Sports",
+     "European"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Live24",
+    "url": "https://livelive24.com/",
+    "mirrors": [
+     "https://livelive24.st/"
+    ],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "1TUbe",
+    "url": "https://www.1tube.org/live-tv",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "TVNow",
+    "url": "https://tvnow.st/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Matchora",
+    "url": "https://matchora.st/channels",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Xumo Play",
+    "url": "https://play.xumo.com/networks",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "US Only"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "DamiTV",
+    "url": "https://damitv.st/livetv",
+    "mirrors": [
+     "https://ondemand.st/",
+     "https://www.90minutes.pro/",
+     "https://ondemand.to"
+    ],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Pluto",
+    "url": "https://pluto.tv/live-tv",
+    "mirrors": [
+     "https://app-lgwebos.pluto.tv/live-tv"
+    ],
+    "tags": [
+     "TV",
+     "Sports",
+     "US Only"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "FreeTVGarden",
+    "url": "https://freetvgarden.com/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports",
+     "Globe Style"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "TV Explorer",
+    "url": "https://tvexplorer.live/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "PFlix Live",
+    "url": "https://pflix.net/live",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "CXtv",
+    "url": "https://www.cxtvlive.com/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "WatchTVs",
+    "url": "https://watchtvs.live/",
+    "mirrors": [],
+    "tags": [
+     "TV"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Global Free TV",
+    "url": "https://www.globalfreetv.com/",
+    "mirrors": [],
+    "tags": [
+     "TV"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "vipotv",
+    "url": "https://vipotv.com/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "SquidTV",
+    "url": "https://www.squidtv.net/",
+    "mirrors": [],
+    "tags": [
+     "TV"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "TVAtlas",
+    "url": "https://tvatlas.app/",
+    "mirrors": [],
+    "tags": [
+     "TV"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "AwardStreams",
+    "url": "https://awardstreams.pages.dev/",
+    "mirrors": [],
+    "tags": [
+     "Live Award Shows"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Puffer",
+    "url": "https://puffer.stanford.edu/",
+    "mirrors": [],
+    "tags": [
+     "San Fran TV",
+     "Requires Sign-Up"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "TV.Jest",
+    "url": "https://tv.jest.one/",
+    "mirrors": [
+     "https://worldnews24.tv/"
+    ],
+    "tags": [
+     "News"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "election.run",
+    "url": "https://election.run/",
+    "mirrors": [],
+    "tags": [
+     "Multi-Stream Election Streams",
+     "News"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Koryo TV",
+    "url": "https://kcnawatch.us/korea-central-tv-livestream",
+    "mirrors": [
+     "https://koryo.tv/"
+    ],
+    "tags": [
+     "North Korean Live TV"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false,
+    "note": "primary https://koryo.tv/ answered 503; using this mirror instead"
+   }
+  ],
+  "more": [
+   {
+    "name": "MST3K FOREVER-a-thon",
+    "url": "https://pluto.tv/us/watch/live-tv/30604/",
+    "mirrors": [
+     "https://www.youtube.com/@MST3K/streams",
+     "https://www.twitch.tv/mst3k"
+    ],
+    "tags": [
+     "Mystery Science Theater 3000 Live Streams",
+     "Chat"
+    ],
+    "group": "Stream Lounges",
+    "pick": true,
+    "index": false,
+    "note": "primary https://www.youtube.com/@MST3K/streams answered 000; using this mirror instead"
+   },
+   {
+    "name": "RiffTrax Twitch",
+    "url": "https://pluto.tv/live-tv/rifftrax",
+    "mirrors": [
+     "https://www.twitch.tv/rifftrax"
+    ],
+    "tags": [
+     "RiffTrax Live Streams",
+     "Chat"
+    ],
+    "group": "Stream Lounges",
+    "pick": true,
+    "index": false,
+    "note": "primary https://www.twitch.tv/rifftrax answered 000; using this mirror instead"
+   },
+   {
+    "name": "Vimeo",
+    "url": "https://vflix.pages.dev/",
+    "mirrors": [
+     "https://vimeo.com/watch",
+     "https://www.viddsee.com/",
+     "https://www.shortverse.com/explore",
+     "https://www.shortoftheweek.com/",
+     "https://web.watchargo.com/"
+    ],
+    "tags": [
+     "Short Films"
+    ],
+    "group": "Specialty Streaming",
+    "pick": true,
+    "index": false,
+    "note": "primary https://vimeo.com/watch answered 000; using this mirror instead"
+   },
+   {
+    "name": "Ubu",
+    "url": "https://ubu.com/film/",
+    "mirrors": [],
+    "tags": [
+     "Short Films",
+     "Avant-Garde"
+    ],
+    "group": "Specialty Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "RareFilmm",
+    "url": "https://rarefilmm.com/",
+    "mirrors": [
+     "https://0xdb.org/"
+    ],
+    "tags": [
+     "Rare Movies"
+    ],
+    "group": "Specialty Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Kodasusaka",
+    "url": "https://kodasusaka.com/movies",
+    "mirrors": [],
+    "tags": [
+     "Rare",
+     "Classic Japanese Movies",
+     "Some NSFW"
+    ],
+    "group": "Specialty Streaming",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "TTN",
+    "url": "https://watchttn.com/",
+    "mirrors": [],
+    "tags": [
+     "Random Streams",
+     "Chat"
+    ],
+    "group": "Stream Lounges",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "React.tv",
+    "url": "https://react.tv/",
+    "mirrors": [],
+    "tags": [
+     "Random Streams"
+    ],
+    "group": "Stream Lounges",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Baked.live",
+    "url": "https://baked.live/",
+    "mirrors": [],
+    "tags": [
+     "Random User Channels",
+     "Chat"
+    ],
+    "group": "Stream Lounges",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "psp-tv",
+    "url": "http://sync.coconono.org",
+    "mirrors": [],
+    "tags": [
+     "Random User Channels",
+     "Chat"
+    ],
+    "group": "Stream Lounges",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "cytube",
+    "url": "https://cytu.be/",
+    "mirrors": [],
+    "tags": [
+     "Random User Channels",
+     "Chat"
+    ],
+    "group": "Stream Lounges",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Kosmi",
+    "url": "https://app.kosmi.io/room/lobby",
+    "mirrors": [],
+    "tags": [
+     "Random User Channels",
+     "Chat"
+    ],
+    "group": "Stream Lounges",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "VaughnLive",
+    "url": "https://vaughn.live/browse/misc",
+    "mirrors": [],
+    "tags": [
+     "Random User Channels",
+     "Chat"
+    ],
+    "group": "Stream Lounges",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "SPELUNKR",
+    "url": "https://spelunkr.tv/",
+    "mirrors": [
+     "https://www.backwhentv.com/tv/"
+    ],
+    "tags": [
+     "Cable TV Style Archive Stream Browsers"
+    ],
+    "group": "Stream Lounges",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "YTCH",
+    "url": "https://ytch.tv/",
+    "mirrors": [
+     "https://channelsurfer.tv/",
+     "https://freetvz.com/"
+    ],
+    "tags": [
+     "Cable TV Style YouTube Stream Browsers",
+     "Custom Channels"
+    ],
+    "group": "Stream Lounges",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "RetroStrange",
+    "url": "https://retrostrange.com/",
+    "mirrors": [],
+    "tags": [
+     "Public Domain Stream",
+     "Chat"
+    ],
+    "group": "Stream Lounges",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "VersusMedia",
+    "url": "https://watch.versusmedia.com/live-channel",
+    "mirrors": [],
+    "tags": [
+     "Independent Film Stream"
+    ],
+    "group": "Stream Lounges",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Toonami Aftermath",
+    "url": "https://www.toonamiaftermath.com/",
+    "mirrors": [],
+    "tags": [
+     "Toonami Livestream",
+     "Chat"
+    ],
+    "group": "Stream Lounges",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "LIMA",
+    "url": "https://www.li-ma.nl/",
+    "mirrors": [],
+    "tags": [
+     "Short",
+     "Experimental Films"
+    ],
+    "group": "Specialty Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "LightCone",
+    "url": "https://lightcone.org/en",
+    "mirrors": [],
+    "tags": [
+     "Short",
+     "Experimental Films"
+    ],
+    "group": "Specialty Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Rohesia Hamilton Metcalfe",
+    "url": "https://www.panix.com/~hamiltro/links/",
+    "mirrors": [],
+    "tags": [
+     "Experimental Films"
+    ],
+    "group": "Specialty Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Zero1Cine",
+    "url": "https://zero1cine.com/",
+    "mirrors": [],
+    "tags": [
+     "AI Generated Films"
+    ],
+    "group": "Specialty Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "HomeMovies101",
+    "url": "https://www.homemovies100.it/en/",
+    "mirrors": [],
+    "tags": [
+     "Home Movies"
+    ],
+    "group": "Specialty Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Prelinger Archives",
+    "url": "https://www.panix.com/~footage/",
+    "mirrors": [],
+    "tags": [
+     "Ephemeral Films"
+    ],
+    "group": "Specialty Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "GlobalShakespeares",
+    "url": "https://globalshakespeares.mit.edu/",
+    "mirrors": [],
+    "tags": [
+     "Shakespeare Performance Recordings"
+    ],
+    "group": "Specialty Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "TVARK",
+    "url": "https://tvark.org/",
+    "mirrors": [
+     "https://dailycommercials.com/"
+    ],
+    "tags": [
+     "Commercial",
+     "TV Promo Archives"
+    ],
+    "group": "Specialty Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "DPAN",
+    "url": "https://dpan.tv/",
+    "mirrors": [
+     "https://deaffestonlinecinema.eventive.org/",
+     "https://deafmovie.org/free/",
+     "https://lumotv.co.uk/"
+    ],
+    "tags": [
+     "Deaf Entertainment",
+     "News"
+    ],
+    "group": "Specialty Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Audiovault",
+    "url": "https://audiovault.net/",
+    "mirrors": [],
+    "tags": [
+     "Descriptive Audio for Blind Users"
+    ],
+    "group": "Specialty Streaming",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "JustWatch",
+    "url": "https://www.justwatch.com/us?monetization_types=free",
+    "mirrors": [
+     "https://www.galaxymovies.app/"
+    ],
+    "tags": [
+     "Free w",
+     "Ads Directories"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": true
+   }
+  ]
+ },
+ "languages": {
+  "Arabic": [
+   {
+    "name": "Kawaii Anime",
+    "url": "https://kawaiianime.cc/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false
+   }
+  ],
+  "Chinese": [
+   {
+    "name": "BiliBili",
+    "url": "https://www.bilibili.com/",
+    "mirrors": [
+     "https://www.bilibili.tv/"
+    ],
+    "tags": [
+     "YouTube and TikTok Alt"
+    ],
+    "group": "Chinese",
+    "pick": true,
+    "index": false
+   }
+  ],
+  "French": [
+   {
+    "name": "Aether",
+    "url": "https://aether.ist/",
+    "mirrors": [
+     "https://aether.cx/"
+    ],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Auto-Next"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Bowd",
+    "url": "https://bowdtv.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Live TV"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false
+   }
+  ],
+  "German": [
+   {
+    "name": "Filmo",
+    "url": "https://filmo.to/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "720p"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Aether",
+    "url": "https://aether.ist/",
+    "mirrors": [
+     "https://aether.cx/"
+    ],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Auto-Next"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Stiftung imai",
+    "url": "https://stiftung-imai.de/",
+    "mirrors": [],
+    "tags": [
+     "Video Archive"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false
+   }
+  ],
+  "Indian Languages": [
+   {
+    "name": "1Waves",
+    "url": "http://1waves.gd/",
+    "mirrors": [
+     "https://www.1flex.org/",
+     "https://www.1tube.org/"
+    ],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Auto-Next"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "HydraHD",
+    "url": "https://hydrahd.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Auto-Next"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Abibli",
+    "url": "https://abibli.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "IndianCine",
+    "url": "https://indiancine.ma/",
+    "mirrors": [],
+    "tags": [
+     "Indian Short",
+     "Classic Movies"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false
+   }
+  ],
+  "Italian": [
+   {
+    "name": "7Movies",
+    "url": "https://7movies.ac/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Auto-Next"
+    ],
+    "group": "Italian",
+    "pick": false,
+    "index": false
+   }
+  ],
+  "Persian": [
+   {
+    "name": "Cineverse",
+    "url": "https://streaming.cineverse.com/",
+    "mirrors": [],
+    "tags": [
+     "Free w",
+     "Ads"
+    ],
+    "group": "Persian",
+    "pick": false,
+    "index": false
+   }
+  ],
+  "Polish": [
+   {
+    "name": "Strumyk",
+    "url": "https://strumyk.pk/",
+    "mirrors": [
+     "https://strims24.pl/",
+     "https://strims24.st/"
+    ],
+    "tags": [
+     "Stream Aggregator"
+    ],
+    "group": "Polish",
+    "pick": true,
+    "index": false
+   }
+  ],
+  "Spanish": [
+   {
+    "name": "7Movies",
+    "url": "https://7movies.ac/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Auto-Next"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Aether",
+    "url": "https://aether.ist/",
+    "mirrors": [
+     "https://aether.cx/"
+    ],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Auto-Next"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Cinezo",
+    "url": "https://www.cinezo.st/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Auto-Next",
+     "Watch Parties"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Pluto Spanish",
+    "url": "https://pluto.tv/",
+    "mirrors": [],
+    "tags": [
+     "Free w",
+     "Ads"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false
+   },
+   {
+    "name": "Platfo Filmo",
+    "url": "https://filmo.platfo.es/pages/home",
+    "mirrors": [],
+    "tags": [
+     "Spanish Film Archives"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false
+   }
+  ]
+ }
+}
