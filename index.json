@@ -9,6 +9,13 @@
    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/PangTouY00/anantplay-sources-cn/main/sites-ok.json"
   },
   {
+   "id": "sites-mainland",
+   "name": "影视站点（中国大陆站点）",
+   "description": "28 家：央视/CCTV 直播与栏目、1905 电影网、腾讯、爱奇艺、优酷、芒果TV、B 站番剧、AcFun、哔咪/OmoFun/西瓜卡通、虎牙、斗鱼、西瓜、抖音、网易云、猫耳FM、克拉克拉、5nd。这些地址本机直连实测都返回 200；大站的正片多数需要登录或会员。",
+   "type": "sites",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/PangTouY00/anantplay-sources-cn/main/sites-cn-only.json"
+  },
+  {
    "id": "events-cn",
    "name": "赛事（实测能打开）",
    "description": "同一轮实测：每场赛事只保留它列出的、这台网络能连上的直播站点。",
