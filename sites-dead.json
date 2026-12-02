@@ -1,0 +1,8645 @@
+{
+ "name": "影视站点（这台网络直连不可达）",
+ "rows": {
+  "movies": [
+   {
+    "name": "PopcornMovies",
+    "url": "https://popcornmovies.st/",
+    "mirrors": [
+     "https://bingebox.ac/"
+    ],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Spacedom",
+    "url": "https://spacedom.live/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Way2Movies",
+    "url": "https://way2movies.vip/",
+    "mirrors": [
+     "https://old.way2movies.vip",
+     "https://beta.way2movies.live/",
+     "https://way2movies.live/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "NEPU",
+    "url": "https://nepu.io/",
+    "mirrors": [
+     "https://nepu.is/",
+     "https://nepu.app/"
+    ],
+    "tags": [
+     "4K"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "arc018",
+    "url": "https://arc018.stream/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Popup + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Tubi",
+    "url": "https://tubitv.com",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "720p"
+    ],
+    "group": "Free w/ Ads",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "OK",
+    "url": "https://ok.ru/video",
+    "mirrors": [],
+    "tags": [],
+    "group": "Video Streaming",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Dailymotion",
+    "url": "https://www.dailymotion.com/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Video Streaming",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Video Search CSE",
+    "url": "https://cse.google.com/cse?cx=006516753008110874046:6v9mqdaai6q#gsc.tab=0",
+    "mirrors": [],
+    "tags": [
+     "Multi-Site Video Search"
+    ],
+    "group": "Video Streaming",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "GoPlay",
+    "url": "https://goplay.su/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Internet Archive",
+    "url": "https://archive.org/details/moviesandfilms",
+    "mirrors": [],
+    "tags": [
+     "Classic",
+     "Silent Films"
+    ],
+    "group": "Classics / Public Domain",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Danish Silent Film",
+    "url": "https://www.stumfilm.dk/en/stumfilm",
+    "mirrors": [],
+    "tags": [
+     "Danish Silent Film Archive"
+    ],
+    "group": "Classics / Public Domain",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "The Library of Congress",
+    "url": "https://www.loc.gov/film-and-videos/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "Short Films"
+    ],
+    "group": "Film Archives",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "USNationalArchives",
+    "url": "https://www.youtube.com/@USNationalArchives",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "Short Films"
+    ],
+    "group": "Film Archives",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Lightflix",
+    "url": "https://lightflix.app/",
+    "mirrors": [
+     "https://afterdusk.app/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Koddo",
+    "url": "https://koddo.to/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Stellar",
+    "url": "https://stellar.rip/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Willow",
+    "url": "https://willowmovies.com/",
+    "mirrors": [],
+    "tags": [
+     "1080p"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "3eyedraven",
+    "url": "https://3eyedraven.watch/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Mapple",
+    "url": "https://mapple.fun/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Screenscape",
+    "url": "https://screenscape.me/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Flixtrz",
+    "url": "https://flixtrz.com/",
+    "mirrors": [],
+    "tags": [
+     "720p",
+     "Dual Audio",
+     "Ad-Toggle"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "RidoMovies",
+    "url": "https://ridomovie.to/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "External Subs"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "M4uHD",
+    "url": "https://m4uhd.vip",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Popup + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "FshareTV",
+    "url": "https://fsharetv.co/",
+    "mirrors": [],
+    "tags": [
+     "1080p"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Q62",
+    "url": "https://q62flix.ws/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "CinemaCity",
+    "url": "https://cinemacity.cc/",
+    "mirrors": [],
+    "tags": [
+     "480p",
+     "Dual Audio",
+     "Popup + Redirect Free",
+     "Signup Required"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "CineWave",
+    "url": "https://watch.cinewave.qzz.io/",
+    "mirrors": [],
+    "tags": [
+     "22 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Aloso",
+    "url": "https://aloso.vercel.app/",
+    "mirrors": [],
+    "tags": [
+     "46 Sources",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "CineNest",
+    "url": "https://cine-nest-nine.vercel.app/",
+    "mirrors": [],
+    "tags": [
+     "32 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "MilkBox",
+    "url": "https://milkbox.fyi/",
+    "mirrors": [],
+    "tags": [
+     "40 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "DuaFile",
+    "url": "https://download.duafile.com/",
+    "mirrors": [],
+    "tags": [
+     "57 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Meowly",
+    "url": "https://meowly.qzz.io/",
+    "mirrors": [],
+    "tags": [
+     "12 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Streaming CSE",
+    "url": "https://cse.google.com/cse?cx=006516753008110874046:cfdhwy9o57g##gsc.tab=0",
+    "mirrors": [
+     "https://cse.google.com/cse?cx=006516753008110874046:o0mf6t-ugea##gsc.tab=0",
+     "https://cse.google.com/cse?cx=98916addbaef8b4b6",
+     "https://cse.google.com/cse?cx=0199ade0b25835f2e"
+    ],
+    "tags": [
+     "Multi-Site Search"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "7+",
+    "url": "https://7plus.com.au/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "US + AU Only"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Playary",
+    "url": "https://www.playary.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "ARTE",
+    "url": "https://www.arte.tv/en",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Auto-Next"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "BBC iPlayer",
+    "url": "https://www.bbc.co.uk/iplayer",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "UK IP Required (windscribe)",
+     "VPN Recommended even in UK"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "FlixHouse",
+    "url": "https://flixhouse.com/",
+    "mirrors": [],
+    "tags": [
+     "Indie Movies"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "PeerTube",
+    "url": "https://joinpeertube.org/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Video Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "rutube",
+    "url": "https://rutube.ru",
+    "mirrors": [],
+    "tags": [],
+    "group": "Video Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "ultimedia",
+    "url": "https://www.ultimedia.com/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Video Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "odysee",
+    "url": "https://odysee.com/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Video Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Rumble",
+    "url": "https://rumble.com/",
+    "mirrors": [],
+    "tags": [
+     "Requires VPN in Some Countries"
+    ],
+    "group": "Video Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "OnDemandChina",
+    "url": "https://www.ondemandchina.com/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "FilmsByTheYear",
+    "url": "https://www.youtube.com/@FilmsbyTheYear/playlists",
+    "mirrors": [],
+    "tags": [
+     "Classic Films Playlists",
+     "YouTube"
+    ],
+    "group": "Classics / Public Domain",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "moonflix",
+    "url": "https://moonflix.com/",
+    "mirrors": [],
+    "tags": [
+     "Restored",
+     "Colorized Classic Films",
+     "Shows"
+    ],
+    "group": "Classics / Public Domain",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "HuntleyArchives",
+    "url": "https://www.huntleyarchives.com/",
+    "mirrors": [],
+    "tags": [
+     "Rare",
+     "Forgotten Short Films"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "yfanefa",
+    "url": "https://www.yfanefa.com/",
+    "mirrors": [],
+    "tags": [
+     "Yorkshire Film Archive"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "NFSA",
+    "url": "https://www.nfsa.gov.au/",
+    "mirrors": [],
+    "tags": [
+     "Australian Film Archive"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "National Film Archive of Japan",
+    "url": "https://meiji.filmarchives.jp/",
+    "mirrors": [],
+    "tags": [
+     "Japanese Film Archive"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "CCLM",
+    "url": "https://www.cclm.cl/cineteca-online",
+    "mirrors": [],
+    "tags": [
+     "Chilean Film Archives"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Cinematheque",
+    "url": "https://www.cinematheque.fr/henri/english/",
+    "mirrors": [],
+    "tags": [
+     "Rare French Film Archive"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "35mm",
+    "url": "https://35mm.online/en",
+    "mirrors": [],
+    "tags": [
+     "Polish Film Archive"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Imperial War Museums",
+    "url": "https://www.iwm.org.uk/",
+    "mirrors": [],
+    "tags": [
+     "British & Commonwealth War Footage"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Atom Central",
+    "url": "https://www.atomcentral.com/",
+    "mirrors": [],
+    "tags": [
+     "Historical Archive of Atomic & Nuclear Tests"
+    ],
+    "group": "Film Archives",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "tv": [
+   {
+    "name": "PopcornMovies",
+    "url": "https://popcornmovies.st/",
+    "mirrors": [
+     "https://bingebox.ac/"
+    ],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Spacedom",
+    "url": "https://spacedom.live/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Way2Movies",
+    "url": "https://way2movies.vip/",
+    "mirrors": [
+     "https://old.way2movies.vip",
+     "https://beta.way2movies.live/",
+     "https://way2movies.live/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "NEPU",
+    "url": "https://nepu.io/",
+    "mirrors": [
+     "https://nepu.is/",
+     "https://nepu.app/"
+    ],
+    "tags": [
+     "4K"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "arc018",
+    "url": "https://arc018.stream/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Popup + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Tubi",
+    "url": "https://tubitv.com",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "720p"
+    ],
+    "group": "Free w/ Ads",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "GoPlay",
+    "url": "https://goplay.su/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Lightflix",
+    "url": "https://lightflix.app/",
+    "mirrors": [
+     "https://afterdusk.app/"
+    ],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Koddo",
+    "url": "https://koddo.to/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Stellar",
+    "url": "https://stellar.rip/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs",
+     "Popup + Redirect Free"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Willow",
+    "url": "https://willowmovies.com/",
+    "mirrors": [],
+    "tags": [
+     "1080p"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "3eyedraven",
+    "url": "https://3eyedraven.watch/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Mapple",
+    "url": "https://mapple.fun/",
+    "mirrors": [],
+    "tags": [
+     "4K",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Screenscape",
+    "url": "https://screenscape.me/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "External Subs"
+    ],
+    "group": "Stream Aggregators",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Flixtrz",
+    "url": "https://flixtrz.com/",
+    "mirrors": [],
+    "tags": [
+     "720p",
+     "Dual Audio",
+     "Ad-Toggle"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "RidoMovies",
+    "url": "https://ridomovie.to/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "External Subs"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "M4uHD",
+    "url": "https://m4uhd.vip",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Popup + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "FshareTV",
+    "url": "https://fsharetv.co/",
+    "mirrors": [],
+    "tags": [
+     "1080p"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Q62",
+    "url": "https://q62flix.ws/",
+    "mirrors": [],
+    "tags": [
+     "1080p",
+     "Dual Audio",
+     "Popup + Redirect Free"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "CinemaCity",
+    "url": "https://cinemacity.cc/",
+    "mirrors": [],
+    "tags": [
+     "480p",
+     "Dual Audio",
+     "Popup + Redirect Free",
+     "Signup Required"
+    ],
+    "group": "Dedicated-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "CineWave",
+    "url": "https://watch.cinewave.qzz.io/",
+    "mirrors": [],
+    "tags": [
+     "22 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Aloso",
+    "url": "https://aloso.vercel.app/",
+    "mirrors": [],
+    "tags": [
+     "46 Sources",
+     "Pop up + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "CineNest",
+    "url": "https://cine-nest-nine.vercel.app/",
+    "mirrors": [],
+    "tags": [
+     "32 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "MilkBox",
+    "url": "https://milkbox.fyi/",
+    "mirrors": [],
+    "tags": [
+     "40 Sources",
+     "Popup + Redirect Free"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "DuaFile",
+    "url": "https://download.duafile.com/",
+    "mirrors": [],
+    "tags": [
+     "57 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Meowly",
+    "url": "https://meowly.qzz.io/",
+    "mirrors": [],
+    "tags": [
+     "12 Sources"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Streaming CSE",
+    "url": "https://cse.google.com/cse?cx=006516753008110874046:cfdhwy9o57g##gsc.tab=0",
+    "mirrors": [
+     "https://cse.google.com/cse?cx=006516753008110874046:o0mf6t-ugea##gsc.tab=0",
+     "https://cse.google.com/cse?cx=98916addbaef8b4b6",
+     "https://cse.google.com/cse?cx=0199ade0b25835f2e"
+    ],
+    "tags": [
+     "Multi-Site Search"
+    ],
+    "group": "Multi-Server",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "7+",
+    "url": "https://7plus.com.au/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "US + AU Only"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Playary",
+    "url": "https://www.playary.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "ARTE",
+    "url": "https://www.arte.tv/en",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Auto-Next"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "BBC iPlayer",
+    "url": "https://www.bbc.co.uk/iplayer",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "UK IP Required (windscribe)",
+     "VPN Recommended even in UK"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Japanese Animated Film Classics",
+    "url": "https://animation.filmarchives.jp/index.html",
+    "mirrors": [],
+    "tags": [
+     "Japanese Animation Archive"
+    ],
+    "group": "Cartoon Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "HISTORY",
+    "url": "https://play.history.com/",
+    "mirrors": [],
+    "tags": [
+     "Full History",
+     "A+E Episodes"
+    ],
+    "group": "TV Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Adult Swim",
+    "url": "https://www.adultswim.com/videos/",
+    "mirrors": [],
+    "tags": [
+     "Full Adult Swim Episodes"
+    ],
+    "group": "TV Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "HDclump",
+    "url": "https://hdclump.com/",
+    "mirrors": [],
+    "tags": [
+     "Documentaries",
+     "Cooking",
+     "Gardening"
+    ],
+    "group": "TV Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "BrokenSilenze",
+    "url": "https://www.brokensilenze.net/",
+    "mirrors": [],
+    "tags": [
+     "Reality TV"
+    ],
+    "group": "TV Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "r/Panelshow",
+    "url": "https://www.reddit.com/r/panelshow/",
+    "mirrors": [],
+    "tags": [
+     "Panel Shows"
+    ],
+    "group": "TV Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Taskmaster",
+    "url": "https://rentry.co/bbbr4cfr",
+    "mirrors": [],
+    "tags": [
+     "Full Taskmaster Episodes"
+    ],
+    "group": "TV Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "No-Laughing Batsu Game List",
+    "url": "https://redd.it/2fgm9p",
+    "mirrors": [],
+    "tags": [],
+    "group": "TV Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TV Streaming CSE",
+    "url": "https://cse.google.com/cse?cx=006516753008110874046:hrhinud6efg",
+    "mirrors": [],
+    "tags": [],
+    "group": "TV Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "OnDemandChina",
+    "url": "https://www.ondemandchina.com/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Movies"
+    ],
+    "group": "Drama Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "moonflix",
+    "url": "https://moonflix.com/",
+    "mirrors": [],
+    "tags": [
+     "Restored",
+     "Colorized Classic Films",
+     "Shows"
+    ],
+    "group": "Classics / Public Domain",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "sports": [
+   {
+    "name": "Famelack",
+    "url": "https://famelack.com/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports",
+     "Globe Style"
+    ],
+    "group": "Live TV",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "720pier",
+    "url": "https://720pier.ru/",
+    "mirrors": [],
+    "tags": [
+     "Sports Replays",
+     "Torrents"
+    ],
+    "group": "Sports Replays",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Cinevid",
+    "url": "https://cinevid.sbs/channels",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Cinevid",
+    "url": "https://cinevid.sbs/events",
+    "mirrors": [
+     "https://cinevid.link/"
+    ],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Sportsurge",
+    "url": "https://v2.sportsurge.net/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Tap4Sport",
+    "url": "https://tap4sport.st/",
+    "mirrors": [
+     "https://tap4sport.pw/",
+     "http://tap4sport.link/"
+    ],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "CMVTV",
+    "url": "https://cmvwd.lovable.app/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Fantastic Soda",
+    "url": "https://fantasticsoda.com/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "FCTV33",
+    "url": "https://www.fctv33go.beauty/",
+    "mirrors": [],
+    "tags": [],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "OvertakeFans",
+    "url": "https://overtakefans.com/",
+    "mirrors": [],
+    "tags": [
+     "Motorsports"
+    ],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "FreeF1",
+    "url": "https://freef1-live.vercel.app/",
+    "mirrors": [],
+    "tags": [
+     "Motorsports"
+    ],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "r/rugbystreams",
+    "url": "https://www.reddit.com/r/rugbystreams/",
+    "mirrors": [],
+    "tags": [
+     "Rugby"
+    ],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Live Snooker Guide",
+    "url": "https://redd.it/1ibz2yz",
+    "mirrors": [],
+    "tags": [
+     "Snooker"
+    ],
+    "group": "Live Sports",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "LiveXTV",
+    "url": "https://livextv.hybrows.workers.dev/replays",
+    "mirrors": [],
+    "tags": [
+     "Sports Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Classic Sports Fanatic",
+    "url": "https://www.youtube.com/@classicsportsfanatic7183/playlists",
+    "mirrors": [],
+    "tags": [
+     "Full Classic Sports Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Steves Classic Baseball",
+    "url": "https://www.youtube.com/playlist?list=PLbbmEcFXHSnOHeJdpQr0K808cPVzP0t_B",
+    "mirrors": [],
+    "tags": [
+     "Baseball Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "FootballOrigin",
+    "url": "https://www.footballorgin.com/",
+    "mirrors": [],
+    "tags": [
+     "Football Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "r/footballhighlights",
+    "url": "https://www.reddit.com/r/footballhighlights/",
+    "mirrors": [],
+    "tags": [
+     "Football Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "FOOTReplays",
+    "url": "https://www.footreplays.com/",
+    "mirrors": [],
+    "tags": [
+     "Football Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "RuTracker Sports",
+    "url": "https://rutracker.org/forum/index.php?c=28",
+    "mirrors": [],
+    "tags": [
+     "Sports Replays",
+     "Torrents"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Archive Wrestling",
+    "url": "https://archive.org/details/wrestlingtelevision?sort=date",
+    "mirrors": [],
+    "tags": [
+     "Classic Wrestling Replay Archive"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Miselet",
+    "url": "https://vkvideo.ru/@miselet",
+    "mirrors": [],
+    "tags": [
+     "Sumo Wrestling Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TNA / Impact Replays",
+    "url": "https://www.youtube.com/playlist?list=PLSadBNbijyoGV44wd96Fda7-GDYh9UktC",
+    "mirrors": [],
+    "tags": [
+     "TNA",
+     "Impact Wrestling Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "r/MotorsportsReplays",
+    "url": "https://reddit.com/r/MotorsportsReplays",
+    "mirrors": [],
+    "tags": [
+     "Motorsports Replays"
+    ],
+    "group": "Sports Replays",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "anime": [
+   {
+    "name": "animepahe",
+    "url": "https://animepahe.pw/",
+    "mirrors": [],
+    "tags": [
+     "Hard Sub",
+     "Dub",
+     "Some NSFW"
+    ],
+    "group": "Anime Streaming",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Kuroko",
+    "url": "https://kuroko.cc/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "YumeZone",
+    "url": "https://yumezone.live/",
+    "mirrors": [],
+    "tags": [
+     "Hard Subs",
+     "Soft Subs",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Way2Movies Anime",
+    "url": "https://anime.way2movies.vip/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "Dub",
+     "Auto-Next"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AnimeOnsen",
+    "url": "https://animeonsen.xyz/",
+    "mirrors": [],
+    "tags": [
+     "Sub",
+     "720p"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AnimeXin",
+    "url": "https://animexin.dev/",
+    "mirrors": [],
+    "tags": [
+     "Donghua",
+     "Sub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Lucifer Donghua",
+    "url": "https://luciferdonghua.in/",
+    "mirrors": [],
+    "tags": [
+     "Donghua",
+     "Sub"
+    ],
+    "group": "Anime Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "live": [
+   {
+    "name": "Famelack",
+    "url": "https://famelack.com/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports",
+     "Globe Style"
+    ],
+    "group": "Live TV",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TitanTV",
+    "url": "https://titantv.com/",
+    "mirrors": [],
+    "tags": [
+     "Live TV Listings",
+     "TV Schedule"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Cinevid",
+    "url": "https://cinevid.sbs/channels",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sports"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "SHOWROOM",
+    "url": "https://showroom-live.com/",
+    "mirrors": [],
+    "tags": [
+     "Live Performance Broadcasts"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TVCL",
+    "url": "https://www.tvchannellists.com/",
+    "mirrors": [],
+    "tags": [
+     "TV Channel Index"
+    ],
+    "group": "Live TV",
+    "pick": false,
+    "index": true,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "more": [
+   {
+    "name": "EXP TV",
+    "url": "https://linktr.ee/exp.tv",
+    "mirrors": [],
+    "tags": [
+     "Rare",
+     "Vintage",
+     "Obscure Media Stream"
+    ],
+    "group": "Stream Lounges",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Le Cinéma Club",
+    "url": "https://www.lecinemaclub.com/",
+    "mirrors": [],
+    "tags": [
+     "Hand-Picked Indie Films"
+    ],
+    "group": "Specialty Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "MovieCommentaries",
+    "url": "https://www.youtube.com/@moviecommentaries",
+    "mirrors": [],
+    "tags": [
+     "Movie",
+     "TV Director Commentaries"
+    ],
+    "group": "Specialty Streaming",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "YT Movies Multireddit",
+    "url": "https://www.reddit.com/user/nbatman/m/streaming/",
+    "mirrors": [],
+    "tags": [
+     "YouTube Streaming Subreddits"
+    ],
+    "group": "Free w/ Ads",
+    "pick": false,
+    "index": true,
+    "note": "no address of this site answered from here"
+   }
+  ]
+ },
+ "languages": {
+  "Arabic": [
+   {
+    "name": "EgyDead",
+    "url": "https://tv10.egydead.live/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Arabic",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "FaselHD",
+    "url": "https://web11206x.faselhdx.one/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "1080p"
+    ],
+    "group": "Arabic",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Anime3rb",
+    "url": "https://anime3rb.com/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Arabic",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "WitAnime",
+    "url": "https://witanime.site/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Arabic",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TopCinema",
+    "url": "https://topcinemaa.vip/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "EgyBest",
+    "url": "https://egybest.la/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "MySeed",
+    "url": "https://m.myseed.tv/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "MyCima",
+    "url": "https://mycima.gdn/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Laroza TV",
+    "url": "https://llaroza.monster/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "ahwak tv",
+    "url": "https://yam.ahwaktv.net/",
+    "mirrors": [
+     "https://ahwaktv.beer/"
+    ],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TukTukCinema",
+    "url": "https://tuktukcinemas.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "kirmalk",
+    "url": "https://kirmalk.com/kr19",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Anime4up",
+    "url": "https://anime4up.rest/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Animerco",
+    "url": "https://animerco.org/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AnimeZid",
+    "url": "https://animezid.org/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Cartoons"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "RistoAnime",
+    "url": "https://ristoanime.me/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "shahiid",
+    "url": "https://shahiid-anime.net/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "720p"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "ani-cli-arabic",
+    "url": "https://ani-cli-arabic.dev/",
+    "mirrors": [],
+    "tags": [
+     "Anime CLI"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "arabic-toons",
+    "url": "https://www.arabic-toons.com/",
+    "mirrors": [],
+    "tags": [
+     "Cartoons"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "al-fann",
+    "url": "https://www.al-fann.net/",
+    "mirrors": [],
+    "tags": [
+     "Music"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "VyseTV",
+    "url": "https://vysetv.cc/",
+    "mirrors": [],
+    "tags": [
+     "All Platforms"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Rwaq",
+    "url": "https://rwaq.org/",
+    "mirrors": [],
+    "tags": [
+     "Courses",
+     "Signup Required"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Edraak",
+    "url": "https://www.edraak.org/",
+    "mirrors": [],
+    "tags": [
+     "Courses",
+     "Signup Required"
+    ],
+    "group": "Arabic",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Bangla": [
+   {
+    "name": "Fibwatch",
+    "url": "https://fibwatch.art/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Bangla",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "jadoocinema",
+    "url": "https://jadoocinema.net/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Bangla",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Bulgarian": [
+   {
+    "name": "NovaPlay",
+    "url": "https://play.nova.bg/",
+    "mirrors": [],
+    "tags": [
+     "Live TV",
+     "TV",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Bulgarian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Filmifen",
+    "url": "https://filmifen.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "Sub",
+     "Dub"
+    ],
+    "group": "Bulgarian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "BGTVI",
+    "url": "https://bgtvi.com/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sub",
+     "Dub",
+     "720p"
+    ],
+    "group": "Bulgarian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "BGESTV",
+    "url": "https://bgestv.com",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sub",
+     "Dub",
+     "720p"
+    ],
+    "group": "Bulgarian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Seir Sanduk",
+    "url": "https://seirsanduk.online/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Bulgarian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Chinese": [
+   {
+    "name": "Tencent Video",
+    "url": "https://v.qq.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Cartoons",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "MoMoVOD",
+    "url": "https://momovod.app/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "VidHub",
+    "url": "https://vidhub2.top/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "xiaobaotv",
+    "url": "https://www.xiaobaotv.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Hard-Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "ztv.tw",
+    "url": "https://ztv.tw",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "chinaq.app",
+    "url": "https://chinaq.app/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Imaple",
+    "url": "https://imaple8.co/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "xiaoyakankan",
+    "url": "https://xiaoyakankan.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "720p"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "IYF",
+    "url": "https://www.iyf.tv/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Sub",
+     "Dub",
+     "720p"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "gimytw",
+    "url": "https://gimytw.cc/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Cartoons",
+     "Dub"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "viu",
+    "url": "https://viu.tv/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Free w",
+     "Ads"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "hoy",
+    "url": "https://hoy.tv/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Free w",
+     "Ads"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "KokoTV",
+    "url": "https://kokotv.me/",
+    "mirrors": [],
+    "tags": [
+     "Drama",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "nunuju",
+    "url": "https://nunuju.com/",
+    "mirrors": [],
+    "tags": [
+     "Drama",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "dramaq",
+    "url": "https://dramaq.xyz/",
+    "mirrors": [],
+    "tags": [
+     "Drama",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "duanjuhk",
+    "url": "https://duanjuhk.com/",
+    "mirrors": [],
+    "tags": [
+     "Short Drama",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "xgcartoon",
+    "url": "https://www.xgcartoon.com/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Myself-BBS",
+    "url": "https://myself-bbs.com/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AGE Anime",
+    "url": "https://www.agedm.io/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "OMOFUN",
+    "url": "https://www.omofuns.com/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Cartoon",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "bimiacg",
+    "url": "https://www.bimiacg14.net/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "ixigua.com",
+    "url": "https://www.ixigua.com/",
+    "mirrors": [],
+    "tags": [
+     "YouTube and TikTok Alt"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "music.163",
+    "url": "https://music.163.com/",
+    "mirrors": [],
+    "tags": [
+     "Music"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "5nd",
+    "url": "https://www.5nd.com/",
+    "mirrors": [],
+    "tags": [
+     "Music"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "MissEvan",
+    "url": "https://www.missevan.com/",
+    "mirrors": [],
+    "tags": [
+     "Music",
+     "Podcasts",
+     "Audio Comics"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Kilamanbo",
+    "url": "https://kilakila.cn/",
+    "mirrors": [],
+    "tags": [
+     "Audio Comic Drama"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Huya",
+    "url": "https://www.huya.com/",
+    "mirrors": [],
+    "tags": [
+     "Live Streaming"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "IPTV807",
+    "url": "https://iptv807.com/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "數學老師張旭",
+    "url": "https://space.bilibili.com/521685904",
+    "mirrors": [],
+    "tags": [
+     "Math Lessons"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Baidu SkyDrive Video Player",
+    "url": "https://greasyfork.org/en/scripts/426952-%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98%E8%A7%86%E9%A2%91%E6%92%AD%E6%94%BE%E5%B0%8A%E4%BA%AB-vip-%E8%A7%A3%E9%94%81%E8%A7%86%E9%A2%91%E5%80%8D%E6%95%B0-%E8%A7%A3%E9%94%81%E5%85%A8%E9%83%A8%E6%B8%85%E6%99%B0%E5%BA%A6",
+    "mirrors": [],
+    "tags": [
+     "Baidu VIP Video Player"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "acfun.cn",
+    "url": "https://www.acfun.cn/",
+    "mirrors": [],
+    "tags": [
+     "Video Streaming",
+     "YouTube Alt"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Chinese Drama Site Index",
+    "url": "https://www.reddit.com/r/CDrama/wiki/streaming",
+    "mirrors": [],
+    "tags": [
+     "Chinese Drama Sites Index"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": true,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "klyingshi",
+    "url": "https://www.klyingshi4.com/",
+    "mirrors": [],
+    "tags": [
+     "Chinese Streaming Sites Index"
+    ],
+    "group": "Chinese",
+    "pick": false,
+    "index": true,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Czech": [
+   {
+    "name": "Bombuj",
+    "url": "https://bombuj.si/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Czech",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Sledujteto",
+    "url": "https://www.sledujteto.cz/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "1080p"
+    ],
+    "group": "Czech",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "filmbot",
+    "url": "https://filmbot.tv/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Czech",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "mrkaj",
+    "url": "https://mrkaj.me/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Region Locked"
+    ],
+    "group": "Czech",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "uzi.la",
+    "url": "https://uzi.la/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "1080p",
+     "Region Locked"
+    ],
+    "group": "Czech",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "svetserialu",
+    "url": "https://svetserialu.io/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "1080p"
+    ],
+    "group": "Czech",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "sledujfilmy",
+    "url": "https://ww.sledujfilmy.io/",
+    "mirrors": [
+     "https://sledujserialy.io/"
+    ],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "1080p"
+    ],
+    "group": "Czech",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "najserialy",
+    "url": "https://www.najserialy.io/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "1080p"
+    ],
+    "group": "Czech",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Ceskatelevize",
+    "url": "https://www.ceskatelevize.cz/ivysilani/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Czech",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "sweet.tv",
+    "url": "https://sweet.tv/pl/",
+    "mirrors": [],
+    "tags": [
+     "Free w",
+     "Ads",
+     "Channels Only"
+    ],
+    "group": "Czech",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "CSFD",
+    "url": "https://www.csfd.cz/",
+    "mirrors": [],
+    "tags": [
+     "Czech Film Database"
+    ],
+    "group": "Czech",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Filipino": [
+   {
+    "name": "Movies Ni Pipay",
+    "url": "https://moviesnipipay.me/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Some NSFW",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Filipino",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Pinoy Movies Hub",
+    "url": "https://pinoymovieshub.win/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "NSFW",
+     "Sub",
+     "Dub",
+     "720p"
+    ],
+    "group": "Filipino",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "cinema",
+    "url": "https://cinema.com.ph",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Some NSFW"
+    ],
+    "group": "Filipino",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Pinoymoviepedia",
+    "url": "https://pinoymoviepedia.ru/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Some NSFW",
+     "Sub",
+     "Dub",
+     "720p"
+    ],
+    "group": "Filipino",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Pinoy Albums",
+    "url": "https://pinoyalbums.com/",
+    "mirrors": [],
+    "tags": [
+     "Music"
+    ],
+    "group": "Filipino",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Finnish": [
+   {
+    "name": "Elonet",
+    "url": "https://elonet.finna.fi/",
+    "mirrors": [],
+    "tags": [
+     "Classic Movies"
+    ],
+    "group": "Finnish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Areena",
+    "url": "https://areena.yle.fi/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "1080p"
+    ],
+    "group": "Finnish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Viddla",
+    "url": "https://www.viddla.fi/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Requires Library Card"
+    ],
+    "group": "Finnish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TVKaista",
+    "url": "https://www.tvkaista.org/",
+    "mirrors": [],
+    "tags": [
+     "Finnish IPTV"
+    ],
+    "group": "Finnish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Podcast24",
+    "url": "https://podcast24.fi/",
+    "mirrors": [],
+    "tags": [
+     "Podcasts"
+    ],
+    "group": "Finnish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "helpotnopat",
+    "url": "https://helpotnopat.fi/",
+    "mirrors": [],
+    "tags": [
+     "Courses"
+    ],
+    "group": "Finnish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "French": [
+   {
+    "name": "FlixVison",
+    "url": "https://flixvision.xyz/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "French",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "yablom",
+    "url": "https://pirvab.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "French Stream",
+    "url": "https://fs27.lol/",
+    "mirrors": [
+     "https://fsurl.top/"
+    ],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Purstream",
+    "url": "https://purstream.wiki/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "frembed",
+    "url": "https://frembed.uno/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Dub"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Movix",
+    "url": "https://movix.online/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "dulourd",
+    "url": "https://www.dulourd.boo/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Geoblocked"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Paradise lost.666",
+    "url": "https://mfp666.blogspot.com/",
+    "mirrors": [],
+    "tags": [
+     "Classic French Movies",
+     "TV",
+     "Music"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Film à Revoir",
+    "url": "https://filmarevoirnad.blogspot.com/",
+    "mirrors": [],
+    "tags": [
+     "Classic French Movies"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Ciné-Bis-Art",
+    "url": "https://humungus-cinebisart.blogspot.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "Requires Sign-Up"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TF1",
+    "url": "https://www.tf1.fr/",
+    "mirrors": [],
+    "tags": [
+     "Live TV",
+     "Movies",
+     "TV",
+     "Anime",
+     "Requires French VPN for Some Content"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "1jour1film0626",
+    "url": "https://1jour1film0926.cyou/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "myfluneo",
+    "url": "https://myfluneo.eu/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "streaming-integrale",
+    "url": "https://streaming-integrale.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "flemmix",
+    "url": "https://flemmix.party/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "cinelibre",
+    "url": "https://cinelibre.fr/",
+    "mirrors": [],
+    "tags": [
+     "Free w",
+     "Ads Aggregator"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Play RTS",
+    "url": "https://www.rts.ch/play/tv",
+    "mirrors": [],
+    "tags": [
+     "Free w",
+     "Ads"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Cinémathèque de Bretagne",
+    "url": "https://www.cinematheque-bretagne.bzh/",
+    "mirrors": [],
+    "tags": [
+     "Classic",
+     "Amateur Movies"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "ICI Tou.tv",
+    "url": "https://ici.tou.tv/",
+    "mirrors": [],
+    "tags": [
+     "Canada Public Broadcaster",
+     "Movies",
+     "TV",
+     "Docs",
+     "Cartoons",
+     "Requires Sign-Up"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Télé-Québec",
+    "url": "https://www.telequebec.tv/",
+    "mirrors": [],
+    "tags": [
+     "Québec Public Broadcaster",
+     "Movies",
+     "TV",
+     "Docs",
+     "Requires Sign-Up"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TV5+",
+    "url": "https://www.tv5plus.ca/",
+    "mirrors": [],
+    "tags": [
+     "Multiple Broadcasters",
+     "Movies",
+     "TV",
+     "Docs",
+     "No Sign-Up Required"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TFO",
+    "url": "https://www.tfo.org/",
+    "mirrors": [],
+    "tags": [
+     "Ontario French Public Broadcaster",
+     "Movies",
+     "TV",
+     "Docs",
+     "Anime",
+     "No Sign-Up Required"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "DocStream",
+    "url": "https://docstream.fr/",
+    "mirrors": [],
+    "tags": [
+     "Documentaries"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Voiranime",
+    "url": "https://voiranime.cx/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "FRAnime",
+    "url": "https://franime.fr/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "vostfree",
+    "url": "https://vostfree.ws/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "anime-sama",
+    "url": "https://anime-sama.to/",
+    "mirrors": [
+     "https://anime-sama.pw/"
+    ],
+    "tags": [
+     "Anime"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "French Anime",
+    "url": "https://french-anime.com/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "dessinanime",
+    "url": "https://dessinanime.cc/",
+    "mirrors": [],
+    "tags": [
+     "Cartoons",
+     "Anime"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "FSTV",
+    "url": "https://fstv.rest/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "WITV",
+    "url": "https://witv.football/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "molotov.tv",
+    "url": "https://www.molotov.tv/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "tvradiozap",
+    "url": "https://tvradiozap.eu/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "callofliberty",
+    "url": "https://callofliberty.fr/tv/tv.php",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "kiboanime",
+    "url": "https://www.kiboanime.app/",
+    "mirrors": [],
+    "tags": [
+     "Anime Streaming Mobile App"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Grafikart",
+    "url": "https://grafikart.fr/",
+    "mirrors": [],
+    "tags": [
+     "Programming Courses"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "RTS Podcasts",
+    "url": "https://www.rts.ch/audio-podcast/",
+    "mirrors": [],
+    "tags": [
+     "Podcasts"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "fluxradios",
+    "url": "https://www.fluxradios.com/",
+    "mirrors": [],
+    "tags": [
+     "Radio Stations"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "programmes-radio",
+    "url": "https://www.programmes-radio.com/fr/",
+    "mirrors": [],
+    "tags": [
+     "Radio Schedule",
+     "Streaming"
+    ],
+    "group": "French",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "German": [
+   {
+    "name": "Moflix",
+    "url": "https://moflix-stream.xyz/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Dub",
+     "1080p",
+     "Select Free Source (Scroll Down)"
+    ],
+    "group": "German",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Kinoger",
+    "url": "https://kinoger.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "1080p"
+    ],
+    "group": "German",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "S.TO",
+    "url": "https://serienstream.to/",
+    "mirrors": [
+     "https://serien.domains/"
+    ],
+    "tags": [
+     "TV",
+     "Anime",
+     "Dub",
+     "720p"
+    ],
+    "group": "German",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Movie2k",
+    "url": "https://movie2k.cx/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Dub"
+    ],
+    "group": "German",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "FilmPalast",
+    "url": "https://filmpalast.to",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Dub",
+     "720p"
+    ],
+    "group": "German",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Kinoking",
+    "url": "https://kinoking.cc/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Dub",
+     "1080p"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "flixfilmplus",
+    "url": "https://flixfilmplus.de/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Requires Sign-Up"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "megakino3",
+    "url": "https://megakino20.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "streamkiste.taxi",
+    "url": "https://streamkiste.bid/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Dub",
+     "720p"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Einschalten",
+    "url": "https://einschalten.in/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "Dub",
+     "720p"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Haschcon",
+    "url": "https://haschcon.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "720p"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "ardmediathek",
+    "url": "https://www.ardmediathek.de/",
+    "mirrors": [],
+    "tags": [
+     "Public Broadcast"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "zdf",
+    "url": "https://www.zdf.de/",
+    "mirrors": [],
+    "tags": [
+     "Public Broadcast"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Burning Series",
+    "url": "https://burningseries.ac/",
+    "mirrors": [
+     "https://burningseries.cx/"
+    ],
+    "tags": [
+     "TV",
+     "Dub",
+     "720p"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Anime-Loads",
+    "url": "https://www.anime-loads.org/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Dub",
+     "1080p"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Aniworld",
+    "url": "https://aniworld.to",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "Dub",
+     "720p"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TOGGO",
+    "url": "https://www.toggo.de/",
+    "mirrors": [],
+    "tags": [
+     "Cartoons"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "dokustreams",
+    "url": "https://dokustreams.de/",
+    "mirrors": [
+     "https://www.dctp.tv/"
+    ],
+    "tags": [
+     "Documentaries"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Edels Gute Stube",
+    "url": "https://edels-stube.eu/",
+    "mirrors": [],
+    "tags": [
+     "Live TV",
+     "Sports",
+     "Movies",
+     "TV",
+     "Documentaries",
+     "Dub",
+     "720p"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "LiveTV",
+    "url": "https://livetv.sx/dex/",
+    "mirrors": [],
+    "tags": [
+     "Sports"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "SRF.CH",
+    "url": "https://www.srf.ch/",
+    "mirrors": [],
+    "tags": [
+     "Live TV",
+     "Sports",
+     "Requires Swiss VPN"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "2ix2",
+    "url": "https://www.2ix2.com/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "livestream",
+    "url": "https://www.livestream.ad/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Studyflix",
+    "url": "https://studyflix.de/",
+    "mirrors": [],
+    "tags": [
+     "Courses"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "mediathekviewweb",
+    "url": "https://mediathekviewweb.de/",
+    "mirrors": [],
+    "tags": [
+     "IPTV"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "hoerspielprojekt",
+    "url": "https://www.hoerspielprojekt.de/",
+    "mirrors": [],
+    "tags": [
+     "Radio"
+    ],
+    "group": "German",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Greek": [
+   {
+    "name": "Greek-Movies",
+    "url": "https://greek-movies.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Live",
+     "Courses",
+     "Dub",
+     "720p"
+    ],
+    "group": "Greek",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "filmatic",
+    "url": "https://filmatic.online/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Greek",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "gamatotv",
+    "url": "https://gamatotv.com.co/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Greek",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "movio",
+    "url": "https://movio.club/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Greek",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "tainio-mania",
+    "url": "https://tainio-mania.store",
+    "mirrors": [
+     "https://voody-online.com/",
+     "https://moomza.com/"
+    ],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Greek",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "eltube",
+    "url": "https://www.eltube.gr/",
+    "mirrors": [],
+    "tags": [
+     "Movies"
+    ],
+    "group": "Greek",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "ertflix",
+    "url": "https://www.ertflix.gr/en/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Greek",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "An1me",
+    "url": "https://an1me.to/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Greek",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "GRecoTM Builds",
+    "url": "https://grecotm.club/",
+    "mirrors": [],
+    "tags": [
+     "Kodi Builds"
+    ],
+    "group": "Greek",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "GreekTV",
+    "url": "https://greektv.app/",
+    "mirrors": [],
+    "tags": [
+     "IPTV"
+    ],
+    "group": "Greek",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "stokourbeti",
+    "url": "https://stokourbeti.online/",
+    "mirrors": [],
+    "tags": [
+     "Live Sports"
+    ],
+    "group": "Greek",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "greekdocumentaries2",
+    "url": "https://greekdocumentaries2.blogspot.com/",
+    "mirrors": [],
+    "tags": [
+     "Documentaries"
+    ],
+    "group": "Greek",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Live24",
+    "url": "https://live24.gr/",
+    "mirrors": [
+     "https://www.e-radio.gr/"
+    ],
+    "tags": [
+     "Radio"
+    ],
+    "group": "Greek",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Subs4series",
+    "url": "https://www.subs4series.com/",
+    "mirrors": [
+     "https://greeksubs.net",
+     "https://www.subs4free.club/"
+    ],
+    "tags": [
+     "Greek Subtitles"
+    ],
+    "group": "Greek",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Hebrew": [
+   {
+    "name": "JFC",
+    "url": "https://jfc.org.il/",
+    "mirrors": [],
+    "tags": [
+     "Israel Movie Archive"
+    ],
+    "group": "Hebrew",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Animeil-TV",
+    "url": "https://www.animeil-tv.com/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Hebrew",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "aniplus",
+    "url": "https://aniplus.co/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Hebrew",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "GURUTV",
+    "url": "https://gurutv.online/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Hebrew",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "israelTV",
+    "url": "https://israeltv.online/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Hebrew",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "zradio",
+    "url": "https://zradio.live/",
+    "mirrors": [],
+    "tags": [
+     "Radio Stations"
+    ],
+    "group": "Hebrew",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Hungarian": [
+   {
+    "name": "hdmozi",
+    "url": "https://hdmozi.hu/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Hungarian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "OnlineFilmekIngyen",
+    "url": "https://www.onlinefilmekingyen1.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Hungarian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "filmezek",
+    "url": "https://filmezek.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies"
+    ],
+    "group": "Hungarian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "animedrive",
+    "url": "https://animedrive.hu/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Hungarian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Myonlinerádió",
+    "url": "https://myonlineradio.hu/",
+    "mirrors": [],
+    "tags": [
+     "Radio Stations"
+    ],
+    "group": "Hungarian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Indian Languages": [
+   {
+    "name": "Kartoons",
+    "url": "https://kartoons.to/home",
+    "mirrors": [],
+    "tags": [
+     "Cartoons"
+    ],
+    "group": "Indian Languages",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "PirateXPlay",
+    "url": "https://piratexplay.cc/",
+    "mirrors": [],
+    "tags": [
+     "Cartoons",
+     "Anime"
+    ],
+    "group": "Indian Languages",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "ToonStream",
+    "url": "https://toonstream.vip/",
+    "mirrors": [],
+    "tags": [
+     "Cartoons",
+     "Anime",
+     "1080p"
+    ],
+    "group": "Indian Languages",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "MultiMovies",
+    "url": "https://multimovies.wtf/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     ".guru Always Redirects to Main"
+    ],
+    "group": "Indian Languages",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Anime World India",
+    "url": "https://watchanimeworld.one/",
+    "mirrors": [
+     "https://animesalt.cx/"
+    ],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Indian Languages",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TamilMV",
+    "url": "https://www.1tamilmv.lease/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Sub",
+     "Dub",
+     "4K",
+     "1080p",
+     "Indian Languages"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Einthusan",
+    "url": "https://einthusan.tv/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "1080p",
+     "VPN Required"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "saicord",
+    "url": "https://saicord.com/hi/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "VyseTV",
+    "url": "https://vysetv.cc/",
+    "mirrors": [],
+    "tags": [
+     "All Platforms"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "CinemaOS",
+    "url": "https://cinemaos.live/",
+    "mirrors": [
+     "https://cinemaos.tech/"
+    ],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Auto-Next",
+     "Watch Parties"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TamilGun",
+    "url": "https://tamilgun.now/",
+    "mirrors": [],
+    "tags": [
+     "Tamil Movies",
+     "TV",
+     "Dub",
+     "1080p",
+     "720p"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TamilCrow",
+    "url": "https://www.1tamilcrow.net/",
+    "mirrors": [],
+    "tags": [
+     "Tamil Movies"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "tamilbulb",
+    "url": "https://tamilbulb.cc/",
+    "mirrors": [],
+    "tags": [
+     "Tamil Movies"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "tamilblasters",
+    "url": "https://www.1tamilblasters.tech/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "BollyZone",
+    "url": "https://www.bollyzone.to/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "1080p"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "flixsix",
+    "url": "https://flixsix.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Anime Joker",
+    "url": "https://animejoker.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "myflixbd",
+    "url": "https://myflixbd.to/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "PRMovies",
+    "url": "https://prmovies.exchange/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "UniqueStream",
+    "url": "https://uniquestream.net/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "720p"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Screenscape",
+    "url": "https://screenscape.me/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Movi",
+    "url": "https://www.movi.pk/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "1tamilyogi",
+    "url": "https://1tamilyogi.ro/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "5movierulz",
+    "url": "https://www.5movierulz.fitness/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Cloudy",
+    "url": "https://cloudy.pk/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Cartoons",
+     "Sub",
+     "Dub",
+     "720p"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "MX Player on Prime",
+    "url": "https://www.primevideo.com/collection/streamfree?tr=in",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Free w",
+     "Ads"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Anixo",
+    "url": "https://anixohindi.cc/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Anime Sky",
+    "url": "https://animesky.app/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "1XAnime",
+    "url": "https://1xanimes.com/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Aniflix",
+    "url": "https://aniflix.uno/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "desidubanime",
+    "url": "https://www.desidubanime.me/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "mxplayer",
+    "url": "https://www.mxplayer.in/",
+    "mirrors": [],
+    "tags": [
+     "Movies"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Desi Serials",
+    "url": "https://www.desi-serials.to/",
+    "mirrors": [],
+    "tags": [
+     "TV"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "desitv",
+    "url": "https://www.desitv.to/",
+    "mirrors": [],
+    "tags": [
+     "TV"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "All In One Live TV",
+    "url": "https://allinonelivetv.pages.dev/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "crickmail",
+    "url": "https://crickmail.pages.dev/channel-13",
+    "mirrors": [],
+    "tags": [
+     "Live Cricket"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "GPTRTV",
+    "url": "https://gptrtv.site/",
+    "mirrors": [],
+    "tags": [
+     "Live TV",
+     "Android"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "OnlineFMRadio",
+    "url": "https://www.onlinefmradio.in/",
+    "mirrors": [],
+    "tags": [
+     "Radio"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "hungama",
+    "url": "https://www.hungama.com/music/",
+    "mirrors": [],
+    "tags": [
+     "Music"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "jiosaavn",
+    "url": "https://www.jiosaavn.com/",
+    "mirrors": [
+     "https://hayasaka.8man.in/"
+    ],
+    "tags": [
+     "Music"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Swayam Central",
+    "url": "https://swayam.gov.in/",
+    "mirrors": [],
+    "tags": [
+     "Free Courses"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "GateSmashers",
+    "url": "https://www.youtube.com/@GateSmashers",
+    "mirrors": [],
+    "tags": [
+     "Gate Preparation",
+     "Educational"
+    ],
+    "group": "Indian Languages",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Indonesian": [
+   {
+    "name": "OtakuDesu",
+    "url": "https://otakudesu.cloud/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "720p"
+    ],
+    "group": "Indonesian",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "idlixku",
+    "url": "https://idlix.net/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Indonesian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "klikxxi",
+    "url": "https://klikxxi.shop/",
+    "mirrors": [
+     "https://www.klikxxi.com/"
+    ],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Indonesian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Samehadaku",
+    "url": "https://samehadaku.care/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Indonesian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Irama Nusantara",
+    "url": "https://www.iramanusantara.org/en",
+    "mirrors": [],
+    "tags": [
+     "Music"
+    ],
+    "group": "Indonesian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Italian": [
+   {
+    "name": "StreamingUnity",
+    "url": "https://streamingunity.fun/it",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Italian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "StreamingCommunity",
+    "url": "https://streamingcommunityz.mov/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "1080p"
+    ],
+    "group": "Italian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "CB01",
+    "url": "https://cb01uno.cyou/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Italian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Mediaset Infinity",
+    "url": "https://mediasetinfinity.mediaset.it/",
+    "mirrors": [],
+    "tags": [
+     "Live TV",
+     "Movies",
+     "TV",
+     "Documentaries",
+     "Radio",
+     "Dub",
+     "Requires Italian VPN",
+     "Sign-Up Unlocks Extra Features"
+    ],
+    "group": "Italian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "RaiPlay",
+    "url": "https://www.raiplay.it/",
+    "mirrors": [],
+    "tags": [
+     "Live TV",
+     "Movies",
+     "TV",
+     "Dub",
+     "Requires Italian VPN",
+     "Sign-Up Unlocks Channel History"
+    ],
+    "group": "Italian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AnimeWorld",
+    "url": "https://www.animeworld.ac/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Italian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AnimeSaturn",
+    "url": "https://www.animesaturn.net/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Italian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AnimeUnity",
+    "url": "https://www.animeunity.co/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Italian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Toonitalia",
+    "url": "https://toonitalia.xyz/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Anime",
+     "Sub",
+     "Dub"
+    ],
+    "group": "Italian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Arcoiris TV",
+    "url": "https://www.arcoiris.tv/",
+    "mirrors": [],
+    "tags": [
+     "Italian TV",
+     "720p"
+    ],
+    "group": "Italian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Stream4Me",
+    "url": "https://guruhitech.com/kodi-on-demand-e-rinato-ora-si-chiama-stream4me-kodi/",
+    "mirrors": [],
+    "tags": [
+     "Streaming Kodi Addon"
+    ],
+    "group": "Italian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Federica Web Learning",
+    "url": "https://federica.eu/",
+    "mirrors": [],
+    "tags": [
+     "Courses"
+    ],
+    "group": "Italian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Raiplay Sound",
+    "url": "https://www.raiplaysound.it/",
+    "mirrors": [],
+    "tags": [
+     "Podcasts",
+     "Radio"
+    ],
+    "group": "Italian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Japanese": [
+   {
+    "name": "NicoVideo",
+    "url": "https://www.nicovideo.jp/",
+    "mirrors": [],
+    "tags": [
+     "Japanese YouTube Alternative"
+    ],
+    "group": "Japanese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Japanese Animated Film Classics",
+    "url": "https://animation.filmarchives.jp/index.html",
+    "mirrors": [],
+    "tags": [
+     "Japanese Animation Archive"
+    ],
+    "group": "Japanese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Abema",
+    "url": "https://abema.tv/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Japanese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "JapanTV",
+    "url": "https://japantv.app/",
+    "mirrors": [],
+    "tags": [
+     "YouTube TV Style Browser"
+    ],
+    "group": "Japanese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "National Film Archive of Japan",
+    "url": "https://meiji.filmarchives.jp/",
+    "mirrors": [],
+    "tags": [
+     "Japanese Movie Archive"
+    ],
+    "group": "Japanese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "SimulRadio",
+    "url": "https://simulradio.info/",
+    "mirrors": [],
+    "tags": [
+     "Radio"
+    ],
+    "group": "Japanese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Kagakueizo",
+    "url": "https://www.kagakueizo.org/",
+    "mirrors": [],
+    "tags": [
+     "Science Documentaries"
+    ],
+    "group": "Japanese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Twitcasting",
+    "url": "https://twitcasting.tv/",
+    "mirrors": [],
+    "tags": [
+     "Live Streaming"
+    ],
+    "group": "Japanese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Korean": [
+   {
+    "name": "OnDemandKorean",
+    "url": "https://www.ondemandkorea.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "720p"
+    ],
+    "group": "Korean",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "UniqueStream",
+    "url": "https://uniquestream.net/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "720p"
+    ],
+    "group": "Korean",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AQ Stream",
+    "url": "https://aqstream.com/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Korean",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Chzzk",
+    "url": "https://chzzk.naver.com/",
+    "mirrors": [],
+    "tags": [
+     "Live Streams"
+    ],
+    "group": "Korean",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "eHistory",
+    "url": "https://www.ehistory.go.kr/",
+    "mirrors": [],
+    "tags": [
+     "Video Archive",
+     "Cultural Films"
+    ],
+    "group": "Korean",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Persian": [
+   {
+    "name": "Live Farsi",
+    "url": "https://www.diycraftsguide.com/safeasli",
+    "mirrors": [],
+    "tags": [
+     "Persian Movies",
+     "TV",
+     "Live",
+     "1080p"
+    ],
+    "group": "Persian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Nostalgik",
+    "url": "https://nostalgiktv.org/",
+    "mirrors": [],
+    "tags": [
+     "Persian Movies",
+     "TV",
+     "Cartoons",
+     "720p"
+    ],
+    "group": "Persian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "imvbox",
+    "url": "https://www.imvbox.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Sub"
+    ],
+    "group": "Persian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "hikoca",
+    "url": "https://persiamovbox.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Persian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "ParsaTV",
+    "url": "https://www.parsatv.com/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Persian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Polish": [
+   {
+    "name": "Shinden",
+    "url": "https://shinden.pl/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Polish",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Obejrzyj",
+    "url": "https://www.obejrzyj.to/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Polish",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Grupa Mirai",
+    "url": "https://www.grupa-mirai.pl/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Polish",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Virpe",
+    "url": "https://virpe.cc/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Vestroiakr",
+    "url": "https://vestroiakr.blogspot.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Zaluknij",
+    "url": "https://zaluknij.cc/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "filmyonline",
+    "url": "https://filmyonline.cc/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "ninateka",
+    "url": "https://ninateka.pl/",
+    "mirrors": [],
+    "tags": [
+     "Movies"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Bajeczki24",
+    "url": "https://bajeczki24.pl/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Ekino-TV",
+    "url": "https://ekino.ws/",
+    "mirrors": [
+     "https://ekino.sx/"
+    ],
+    "tags": [
+     "Movies",
+     "TV",
+     "Sub",
+     "720p"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "KreskówkaSubs",
+    "url": "https://kreskowkasubs.blogspot.com/",
+    "mirrors": [],
+    "tags": [
+     "Cartoons",
+     "Sub",
+     "Dub"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Filman",
+    "url": "https://filman.cc/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "iitv",
+    "url": "https://iitv.info",
+    "mirrors": [],
+    "tags": [
+     "TV"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "centrum-dramy",
+    "url": "https://centrum-dramy.pl/",
+    "mirrors": [],
+    "tags": [
+     "Asian Drama"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Rakuten",
+    "url": "https://www.rakuten.tv/pl/gardens/avod-fast",
+    "mirrors": [],
+    "tags": [
+     "Free w",
+     "Ads"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "sweet.tv",
+    "url": "https://sweet.tv/pl/",
+    "mirrors": [],
+    "tags": [
+     "Free w",
+     "Ads",
+     "Channels Only"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "vod.tvp",
+    "url": "https://vod.tvp.pl/",
+    "mirrors": [],
+    "tags": [
+     "Free w",
+     "Ads"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Pilot",
+    "url": "https://pilot.wp.pl/",
+    "mirrors": [],
+    "tags": [
+     "Free w",
+     "Ads"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "megogo",
+    "url": "https://megogo.net/",
+    "mirrors": [],
+    "tags": [
+     "Free w",
+     "Ads"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "player.pl",
+    "url": "https://player.pl/",
+    "mirrors": [],
+    "tags": [
+     "Free w",
+     "Ads"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "FilmPolski",
+    "url": "https://filmpolski.pl/fp/index.php",
+    "mirrors": [],
+    "tags": [
+     "Polish Video Archive"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "docchi",
+    "url": "https://docchi.pl/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "animezone",
+    "url": "https://www.animezone.pl/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "720p"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "FrixySubs",
+    "url": "https://frixysubs.pl/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Nana Subs",
+    "url": "https://nanasubs.com/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Anime Odcinki",
+    "url": "https://anime-odcinki.pl/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "OgladajAnime",
+    "url": "https://ogladajanime.pl/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Desu-Online",
+    "url": "https://desu-online.pl/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Sport TVP",
+    "url": "https://sport.tvp.pl/",
+    "mirrors": [],
+    "tags": [
+     "Live Sports"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "35mm",
+    "url": "https://35mm.online/",
+    "mirrors": [],
+    "tags": [
+     "Film Archive"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "dokumentalne",
+    "url": "https://dokumentalne.net/",
+    "mirrors": [],
+    "tags": [
+     "Documentaries"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "radio-polska",
+    "url": "https://www.radio-polska.pl/",
+    "mirrors": [
+     "https://radioyanosik.pl/"
+    ],
+    "tags": [
+     "Radio"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Purevideo",
+    "url": "https://majusss.github.io/",
+    "mirrors": [],
+    "tags": [
+     "Streaming App",
+     "Android"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "adapter",
+    "url": "https://adapter.pl/",
+    "mirrors": [],
+    "tags": [
+     "Descriptive Audio for Blind Users"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "FilmWeb",
+    "url": "https://www.filmweb.pl/vod/free",
+    "mirrors": [],
+    "tags": [
+     "Free w",
+     "Ads Service Index"
+    ],
+    "group": "Polish",
+    "pick": false,
+    "index": true,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Portuguese": [
+   {
+    "name": "Gyn Cursos",
+    "url": "https://gyncursos.com.br",
+    "mirrors": [
+     "https://www.cursoemvideo.com",
+     "https://iestudar.com",
+     "https://www.pensarcursos.com.br"
+    ],
+    "tags": [
+     "Courses"
+    ],
+    "group": "Portuguese",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "99",
+    "url": "https://www.99.media/pt/",
+    "mirrors": [],
+    "tags": [
+     "Documentaries",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Libreflix",
+    "url": "https://libreflix.org",
+    "mirrors": [],
+    "tags": [
+     "Portuguese TV",
+     "Documentaries",
+     "720p"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AnimeFire",
+    "url": "https://animefire.one/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "redecanais",
+    "url": "https://redecanais.af/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "goyabu",
+    "url": "https://goyabu.io/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "NetMovies",
+    "url": "https://www.netmovies.com.br",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Requires Login"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Bombozila",
+    "url": "https://bombozila.com",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Requires Login"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Olhos na TV",
+    "url": "https://www.olhosnatv.com.br",
+    "mirrors": [],
+    "tags": [
+     "Live TV",
+     "Sports"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "CXTv",
+    "url": "https://www.cxtv.com.br",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TV Gazeta",
+    "url": "https://www.tvgazeta.com.br/aovivo/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TV Cultura",
+    "url": "https://cultura.uol.com.br/aovivo/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Kultivi",
+    "url": "https://kultivi.com/",
+    "mirrors": [],
+    "tags": [
+     "Courses"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Prime Cursos",
+    "url": "https://www.primecursos.com.br",
+    "mirrors": [],
+    "tags": [
+     "Courses"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "UNIASSELVI",
+    "url": "https://portal.uniasselvi.com.br/cursolivre",
+    "mirrors": [],
+    "tags": [
+     "Courses"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Canal do Ensino",
+    "url": "https://canaldoensino.com.br/blog/",
+    "mirrors": [],
+    "tags": [
+     "Courses"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Omie",
+    "url": "https://academy.omie.com.br",
+    "mirrors": [],
+    "tags": [
+     "Courses"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "MOOC GGTE",
+    "url": "https://moocs.ggte.unicamp.br",
+    "mirrors": [],
+    "tags": [
+     "Courses"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Núcleo do Conhecimento",
+    "url": "https://www.nucleodoconhecimento.com.br",
+    "mirrors": [],
+    "tags": [
+     "Courses"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Escola Virtual Gov",
+    "url": "https://www.escolavirtual.gov.br/catalogo",
+    "mirrors": [],
+    "tags": [
+     "Courses"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Veduca",
+    "url": "https://veduca.org",
+    "mirrors": [],
+    "tags": [
+     "Courses"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Eaulas",
+    "url": "https://eaulas.usp.br/portal/home",
+    "mirrors": [],
+    "tags": [
+     "Learning Videos"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Moodle",
+    "url": "https://moodle.ifrs.edu.br/course/index.php?categoryid=38",
+    "mirrors": [],
+    "tags": [
+     "MOOC Courses"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Marcos Aba",
+    "url": "https://www.youtube.com/@MarcosAba/videos",
+    "mirrors": [],
+    "tags": [
+     "Math Courses"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "DIO",
+    "url": "https://www.dio.me",
+    "mirrors": [],
+    "tags": [
+     "Development Courses"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Palco MP3",
+    "url": "https://www.palcomp3.com.br",
+    "mirrors": [],
+    "tags": [
+     "Music",
+     "MP3"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Rádio J-Hero",
+    "url": "https://radiojhero.com",
+    "mirrors": [],
+    "tags": [
+     "Radio"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Radios.com.br",
+    "url": "https://www.radios.com.br",
+    "mirrors": [],
+    "tags": [
+     "Radio"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Radiosaovivo.net",
+    "url": "https://radiosaovivo.net",
+    "mirrors": [],
+    "tags": [
+     "Radio"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "radio.net",
+    "url": "https://br.radio.net",
+    "mirrors": [],
+    "tags": [
+     "Radio"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "tudoradio.com",
+    "url": "https://tudoradio.com",
+    "mirrors": [],
+    "tags": [
+     "Radio"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Super Rádio Tupi",
+    "url": "https://www.tupi.fm",
+    "mirrors": [],
+    "tags": [
+     "Radio"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "A Rádio Rock",
+    "url": "https://www.radiorock.com.br",
+    "mirrors": [],
+    "tags": [
+     "Radio"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Vagalume FM",
+    "url": "https://vagalume.fm",
+    "mirrors": [],
+    "tags": [
+     "Radio"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Hunter.FM",
+    "url": "https://hunter.fm",
+    "mirrors": [],
+    "tags": [
+     "Radio"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "M80 Rádio",
+    "url": "https://m80.pt",
+    "mirrors": [],
+    "tags": [
+     "Radio"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TSF",
+    "url": "https://www.tsf.pt",
+    "mirrors": [],
+    "tags": [
+     "Radio"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Radio.pt",
+    "url": "https://www.radio.pt",
+    "mirrors": [],
+    "tags": [
+     "Radio"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Antena 1",
+    "url": "https://www.antena1.com.br",
+    "mirrors": [],
+    "tags": [
+     "Radio"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "CXRadio",
+    "url": "https://www.cxradio.com.br",
+    "mirrors": [],
+    "tags": [
+     "Radio"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Harpa Cristã",
+    "url": "https://harpacrista.org",
+    "mirrors": [
+     "https://play.google.com/store/apps/details?id=br.com.masterapps.harpacristagratis"
+    ],
+    "tags": [
+     "Christian Music",
+     "MP3"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Papo de Gordo",
+    "url": "https://www.papodegordo.com.br/category/podcast/",
+    "mirrors": [],
+    "tags": [
+     "Podcasts"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Kboing FM",
+    "url": "https://www.kboingfm.com.br/podcast/",
+    "mirrors": [],
+    "tags": [
+     "Podcasts"
+    ],
+    "group": "Portuguese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Romanian": [
+   {
+    "name": "Namaste Serials",
+    "url": "https://namasteserials.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Sub",
+     "720p"
+    ],
+    "group": "Romanian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Deseneledublate",
+    "url": "https://deseneledublate.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Sub",
+     "720p"
+    ],
+    "group": "Romanian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "fsonline",
+    "url": "https://www3.fsonline.app/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Sub"
+    ],
+    "group": "Romanian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "desenefaine",
+    "url": "https://desenefaine.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Sub"
+    ],
+    "group": "Romanian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "xfilme",
+    "url": "https://xfilme.ro/",
+    "mirrors": [],
+    "tags": [
+     "Movies"
+    ],
+    "group": "Romanian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "clicksud",
+    "url": "https://click-sud.pro/",
+    "mirrors": [],
+    "tags": [
+     "TV"
+    ],
+    "group": "Romanian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "filmflix",
+    "url": "https://filmflix.ro/",
+    "mirrors": [],
+    "tags": [
+     "Movies"
+    ],
+    "group": "Romanian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "vezihd",
+    "url": "https://vezihd.ro/",
+    "mirrors": [],
+    "tags": [
+     "Movies"
+    ],
+    "group": "Romanian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "ClickSud",
+    "url": "https://clicksud.co/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Sub",
+     "720p"
+    ],
+    "group": "Romanian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "VoxFilmeOnline",
+    "url": "https://voxfilmeonline.biz/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Sub",
+     "720p"
+    ],
+    "group": "Romanian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "luminsangelsseriale",
+    "url": "https://luminsangelsseriale.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Romanian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "DozaAnimată",
+    "url": "https://www.dozaanimata.net/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Cartoons",
+     "Sub",
+     "Dub",
+     "720p"
+    ],
+    "group": "Romanian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Cool TV Online",
+    "url": "https://www.cool-etv.net/",
+    "mirrors": [],
+    "tags": [
+     "Live TV",
+     "Sports"
+    ],
+    "group": "Romanian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Subs.ro",
+    "url": "https://subs.ro/",
+    "mirrors": [
+     "https://www.subtitrari-noi.ro/",
+     "https://www.titrari.ro/"
+    ],
+    "tags": [
+     "Subtitles"
+    ],
+    "group": "Romanian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Russian": [
+   {
+    "name": "Kinohub",
+    "url": "https://on.kinohub.vip/",
+    "mirrors": [
+     "https://tv.kinohub.vip/",
+     "https://kinomix.web.app/"
+    ],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Russian",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "KinoGo",
+    "url": "https://kinogo.ec/",
+    "mirrors": [
+     "https://kinogo.luxury/",
+     "https://kinogo2026.com/"
+    ],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Russian",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "YummyAnime",
+    "url": "https://ru.yummyani.me/",
+    "mirrors": [
+     "https://old.yummyani.me/"
+    ],
+    "tags": [
+     "Anime",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Russian",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AnimeLIB",
+    "url": "https://animelib.org/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "Dub",
+     "1080p (account required)"
+    ],
+    "group": "Russian",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "HD VideoBox",
+    "url": "https://strannikmodz.me/apps/media/135-hdvideobox-222.html",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Aggregator",
+     "Android App"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "KinoBase",
+    "url": "https://kinobase.org/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "kinokong",
+    "url": "https://kinokong.es/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "EX-FS",
+    "url": "https://ex-fs.net/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Zona Plus",
+    "url": "https://w140.zona.plus/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Dub"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "KinoFlux",
+    "url": "https://kinogo.fit/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "filmix",
+    "url": "https://filmix.gg/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "720p"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Kinotochka",
+    "url": "https://kinovibe.cc/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Dub",
+     "720p"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "filmozavr",
+    "url": "https://filmozavr.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Dub"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "seasonvar",
+    "url": "https://seasonvar.ru/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Dub",
+     "720p"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Shiza Project",
+    "url": "https://shiza-project.com/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Dub",
+     "720p"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AniFilm",
+    "url": "https://anifilm.pro/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AniLiberty",
+    "url": "https://aniliberty.top/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Animestars",
+    "url": "https://animesss.com/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Anidub",
+    "url": "https://anidub.pro/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Tunime",
+    "url": "https://an0ncer.github.io/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "yummyanime",
+    "url": "https://yummyanime.tv/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AnimeGO",
+    "url": "https://animego.me/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AniLabX",
+    "url": "https://anilabx.xyz/",
+    "mirrors": [],
+    "tags": [
+     "Android Anime",
+     "Cartoons",
+     "Drama App"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "RUkino",
+    "url": "https://rukino.org/",
+    "mirrors": [],
+    "tags": [
+     "Russian Movies",
+     "TV",
+     "1080p"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Soviet Movies Online",
+    "url": "https://sovietmoviesonline.com/",
+    "mirrors": [],
+    "tags": [
+     "Soviet Movies",
+     "Sub"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Dokonlin",
+    "url": "https://www.dokonlin.online/",
+    "mirrors": [],
+    "tags": [
+     "Documentaries",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "liveam",
+    "url": "https://liveam.tv/",
+    "mirrors": [],
+    "tags": [
+     "TV"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "mult-fan",
+    "url": "https://mult-fan.tv/",
+    "mirrors": [],
+    "tags": [
+     "Cartoons"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Ok.ru",
+    "url": "https://ok.ru/",
+    "mirrors": [
+     "https://vk.com/"
+    ],
+    "tags": [
+     "Russian Video Sharing Sites"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "animatsiya",
+    "url": "https://animatsiya.net/",
+    "mirrors": [],
+    "tags": [
+     "Russian Animation Archive"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TurkishTV",
+    "url": "https://turkishtv.co/",
+    "mirrors": [
+     "https://turserial.info/",
+     "https://kinoturk.net/",
+     "https://turkrutv.net/"
+    ],
+    "tags": [
+     "Turkish TV w",
+     "Russian Subs"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TVRF",
+    "url": "https://tvrf.online/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Viks",
+    "url": "https://live.viks.tv/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Telik",
+    "url": "https://telik.top/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "ontivi",
+    "url": "https://ip.ontivi.net/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "smotret",
+    "url": "https://smotret.tv/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "federal",
+    "url": "https://federal.tv/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "RUTube Live",
+    "url": "https://rutube.ru/feeds/live/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "televizor",
+    "url": "https://televizor24.tv/tv/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "livestream",
+    "url": "https://www.livestream.ad/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Glaz.tv",
+    "url": "https://glaz.tv/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "DomaTV",
+    "url": "http://live.domatv.net/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "finttv",
+    "url": "https://finttv.in/",
+    "mirrors": [],
+    "tags": [
+     "Live Sports"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Anixart",
+    "url": "https://anixart-app.com/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "Dub",
+     "720p",
+     "Android App"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "z3.fm",
+    "url": "https://z3.fm/",
+    "mirrors": [],
+    "tags": [
+     "Music"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "E:\\\\music\\\\",
+    "url": "https://vk.com/e_music",
+    "mirrors": [],
+    "tags": [
+     "Music"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Russian Records",
+    "url": "https://www.russian-records.com/",
+    "mirrors": [],
+    "tags": [
+     "Russian Record Recordings"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Top Radio",
+    "url": "https://top-radio.ru/",
+    "mirrors": [],
+    "tags": [
+     "Radio"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Teach.in",
+    "url": "https://teach-in.ru/",
+    "mirrors": [],
+    "tags": [
+     "Lectures"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "videotuts",
+    "url": "https://videotuts.ru/",
+    "mirrors": [],
+    "tags": [
+     "Design Video Tutorials"
+    ],
+    "group": "Russian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Slovak": [
+   {
+    "name": "jOj Archive",
+    "url": "https://www.joj.sk/relacie",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Slovak",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "tuu.to",
+    "url": "https://tuu.to/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Geoblocked"
+    ],
+    "group": "Slovak",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Markiza",
+    "url": "https://www.markiza.sk/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Slovak",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "rtvs",
+    "url": "https://www.rtvs.sk/televizia/archiv",
+    "mirrors": [],
+    "tags": [
+     "TV"
+    ],
+    "group": "Slovak",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Bombuj",
+    "url": "https://bombuj.si/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Slovak",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "sweet.tv",
+    "url": "https://sweet.tv/",
+    "mirrors": [],
+    "tags": [
+     "Free w",
+     "Ads",
+     "Channels Only"
+    ],
+    "group": "Slovak",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "MojeVideo",
+    "url": "https://www.mojevideo.sk/",
+    "mirrors": [
+     "https://m.mojevideo.sk/"
+    ],
+    "tags": [
+     "User Videos"
+    ],
+    "group": "Slovak",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Spanish": [
+   {
+    "name": "HDFull",
+    "url": "https://dominioshdfull.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "1080p",
+     "Signup Required",
+     "Castilian",
+     "Latino"
+    ],
+    "group": "Spanish",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "PelisForte",
+    "url": "https://pelisforte.se/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Spanish",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Cinubo",
+    "url": "https://cinubo.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Signup Required"
+    ],
+    "group": "Spanish",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AnimeAV1",
+    "url": "https://animeav1.com/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Spanish",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "LaQuay TDT Channels",
+    "url": "https://www.tdtchannels.com/",
+    "mirrors": [],
+    "tags": [
+     "Live TV",
+     "Live Radio",
+     "IPTV",
+     "Castilian"
+    ],
+    "group": "Spanish",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Zonaleros",
+    "url": "https://www.zona-leros.com/peliculas-hd-online-lat",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "1080p",
+     "Latino"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Solo Latino",
+    "url": "https://sololatino.net/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "1080p",
+     "Latino"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "VyseTV",
+    "url": "https://vysetv.cc/",
+    "mirrors": [],
+    "tags": [
+     "All Platforms"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Tubepelis",
+    "url": "https://www.tubepelis.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "LaMovie",
+    "url": "https://lamovie.org/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "hackstore2",
+    "url": "https://hackstore2.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "RaroVHS",
+    "url": "https://www.rarovhs.com/",
+    "mirrors": [],
+    "tags": [
+     "Rare Spanish Content"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "PelisPedia",
+    "url": "https://pelispedia.mov/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Latino"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "CompucaliTV",
+    "url": "https://compucalitv.lol/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Descargatepelis",
+    "url": "https://descargatepelis.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "fuegocine",
+    "url": "https://www.fuegocine.com//",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Pelisgo",
+    "url": "https://pelisgo.online/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "El Videoclub Argento",
+    "url": "https://www.elvideoclubargento.com.ar/",
+    "mirrors": [],
+    "tags": [
+     "Argentine Films"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Zoowomaniacos",
+    "url": "https://zoowomaniacos.org/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Rare Films"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Tubi Spanish",
+    "url": "https://tubitv.com/category/spanish_language",
+    "mirrors": [],
+    "tags": [
+     "Free w",
+     "Ads",
+     "May Require VPN"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Plex Spanish",
+    "url": "https://watch.plex.tv/es/on-demand/category/en-espanol",
+    "mirrors": [
+     "https://watch.plex.tv/es/live-tv"
+    ],
+    "tags": [
+     "Free w",
+     "Ads"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "tele-libre",
+    "url": "https://tele-libre.live/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Teleonline",
+    "url": "https://teleonline.org/",
+    "mirrors": [],
+    "tags": [
+     "Live TV"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "rtvcplay",
+    "url": "https://rtvcplay.co/",
+    "mirrors": [],
+    "tags": [
+     "Free Public Colombian TV"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "angulismotv",
+    "url": "https://angulismotv.pages.dev",
+    "mirrors": [],
+    "tags": [
+     "Live Sports"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "stream-xhd",
+    "url": "https://streamxhd.com/",
+    "mirrors": [],
+    "tags": [
+     "Live Sports"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Cinecalidad",
+    "url": "https://www.cinecalidad.am/",
+    "mirrors": [
+     "https://lamovie.org/"
+    ],
+    "tags": [
+     "Movies",
+     "TV",
+     "Animation",
+     "Latino"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "detodopeliculas",
+    "url": "https://detodopeliculas.nu/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "verpeliculasonline",
+    "url": "https://verpeliculasonline.org/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "PelisPedia.is",
+    "url": "https://pelispedia.is/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "CineHDPlus",
+    "url": "https://cinehdplus.org/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "EntrePeliculasySeries",
+    "url": "https://entrepeliculasyseries.nz/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "VerPeliculasUltra",
+    "url": "https://verpeliculasultra.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Cinedeantes",
+    "url": "https://cinedeantes2.weebly.com/",
+    "mirrors": [],
+    "tags": [
+     "Classic Films"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Series Peruanas",
+    "url": "https://seriesperu.com/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Drama"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Doramasflix",
+    "url": "https://doramasflix.co/",
+    "mirrors": [],
+    "tags": [
+     "Asian Drama",
+     "Sub",
+     "Latino"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Asialiveaction",
+    "url": "https://asialiveaction.com/",
+    "mirrors": [],
+    "tags": [
+     "Asian Drama"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Doramasyt",
+    "url": "https://www.doramasyt.com/",
+    "mirrors": [],
+    "tags": [
+     "Asian Drama"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Vix",
+    "url": "https://www.vix.com/tv/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "LATAM Only"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Cine Libre Online",
+    "url": "https://www.cinelibreonline.com/",
+    "mirrors": [],
+    "tags": [
+     "YouTube Movies"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Argentine Cinema",
+    "url": "https://www.youtube.com/@argentinecinemawithenglish4476/",
+    "mirrors": [],
+    "tags": [
+     "Argentine YouTube Movies"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Cine.Arplay",
+    "url": "https://play.cine.ar/",
+    "mirrors": [],
+    "tags": [
+     "Argentinian Movies",
+     "TV"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Cinemargentino",
+    "url": "https://www.cinemargentino.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "Documentaries",
+     "Signup Required"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "retinalatina",
+    "url": "https://www.retinalatina.org/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "Documentaries"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "CCLM",
+    "url": "https://www.cclm.cl/cineteca-online",
+    "mirrors": [],
+    "tags": [
+     "Chilean Film Archives"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Naranjas de Hiroshima",
+    "url": "https://www.naranjasdehiroshima.com/",
+    "mirrors": [],
+    "tags": [
+     "Documentaries",
+     "Archives"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "DocumaniaTV",
+    "url": "https://www.documaniatv.com/",
+    "mirrors": [],
+    "tags": [
+     "Documentaries"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Area Documental",
+    "url": "https://www.area-documental.com/",
+    "mirrors": [],
+    "tags": [
+     "Documentaries"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Latanime",
+    "url": "https://latanime.org/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub",
+     "Dub",
+     "Latino"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "JKAnime",
+    "url": "https://jkanime.net/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "TioAnime",
+    "url": "https://tioanime.com/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "InfinityAnime",
+    "url": "https://infinityanime.net/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Animed23",
+    "url": "https://animed23.com/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "veranimes",
+    "url": "https://wwv.veranimes.net/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "mundodonghua",
+    "url": "https://www.mundodonghua.com/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "estrenosanime",
+    "url": "https://estrenosanime.net/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "animeonline",
+    "url": "https://ww3.animeonline.ninja/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Sub"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "LACartoons",
+    "url": "https://www.lacartoons.com/",
+    "mirrors": [],
+    "tags": [
+     "Cartoons"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "LatinLucha",
+    "url": "https://latinlucha.es/",
+    "mirrors": [],
+    "tags": [
+     "WWE",
+     "MMA Replays",
+     "Latino"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "EventosHQ",
+    "url": "https://www.eventoshq.me/",
+    "mirrors": [],
+    "tags": [
+     "WWE",
+     "MMA Replays",
+     "Latino"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Tangos78rpm",
+    "url": "https://www.tangos78rpm.com/",
+    "mirrors": [],
+    "tags": [
+     "Classic Records"
+    ],
+    "group": "Spanish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Swedish": [
+   {
+    "name": "SVT Play",
+    "url": "https://www.svtplay.se/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Swedish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Stockholmskallan",
+    "url": "https://stockholmskallan.stockholm.se/sok/?cstids=6",
+    "mirrors": [],
+    "tags": [
+     "Public Domain Films"
+    ],
+    "group": "Swedish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Turkish": [
+   {
+    "name": "Hdfilmcehennemi",
+    "url": "https://www.hdfilmcehennemi.nl/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Sub",
+     "Dub",
+     "1080p",
+     "Region Locked"
+    ],
+    "group": "Turkish",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "FullHDFilmizlesene",
+    "url": "https://www.fullhdfilmizlesene.now/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Turkish",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "OpenAnime",
+    "url": "https://openani.me/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Region Locked"
+    ],
+    "group": "Turkish",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AnimeciX",
+    "url": "https://animecix.tv/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Region Locked"
+    ],
+    "group": "Turkish",
+    "pick": true,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Dizilla",
+    "url": "https://dizilla.la/",
+    "mirrors": [
+     "https://selcukflix.app/",
+     "https://asyawatch.com/"
+    ],
+    "tags": [
+     "Movies",
+     "TV",
+     "Sub",
+     "Dub",
+     "1080p",
+     "Region Locked"
+    ],
+    "group": "Turkish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Yabancıdizi",
+    "url": "https://yabancidizi.news/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Turkish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "kultfilmler",
+    "url": "https://kultfilmler.net/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Turkish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Diziyou",
+    "url": "https://www.diziyou.one/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Turkish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Dizibox",
+    "url": "https://www.dizibox.live/",
+    "mirrors": [],
+    "tags": [
+     "TV",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Turkish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Jet Film izle",
+    "url": "https://jetfilmizle.app/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "Requires VPN"
+    ],
+    "group": "Turkish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Turkish123",
+    "url": "https://turkish123.wtf/",
+    "mirrors": [
+     "https://yoturkish.to/"
+    ],
+    "tags": [
+     "Turkish TV w",
+     "Eng Subs"
+    ],
+    "group": "Turkish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "WebDramaTurkey",
+    "url": "https://webdramaturkey2.com/",
+    "mirrors": [],
+    "tags": [
+     "Asian Drama"
+    ],
+    "group": "Turkish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AniHub",
+    "url": "https://anihub.com.tr/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Region Locked"
+    ],
+    "group": "Turkish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AsyaAnimeleri",
+    "url": "https://asyaanimeleri.top/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Turkish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Animpow",
+    "url": "https://animpow.com/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Turkish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "cizgimax",
+    "url": "https://cizgimax.online/",
+    "mirrors": [],
+    "tags": [
+     "Cartoons"
+    ],
+    "group": "Turkish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "belgeselx",
+    "url": "https://belgeselx.com/",
+    "mirrors": [],
+    "tags": [
+     "Documentaries"
+    ],
+    "group": "Turkish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Canlı TV",
+    "url": "https://www.canlitv.me/",
+    "mirrors": [],
+    "tags": [
+     "Live TV",
+     "Requires VPN"
+    ],
+    "group": "Turkish",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Ukrainian": [
+   {
+    "name": "Kinostrain",
+    "url": "https://kinostrain.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Use"
+    ],
+    "group": "Ukrainian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "UAKino-Bay",
+    "url": "https://uakino-bay.biz/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Ukrainian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "UASerials",
+    "url": "https://uaserials.my/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime"
+    ],
+    "group": "Ukrainian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "KinoUKR",
+    "url": "https://kinoukr.tv/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Use"
+    ],
+    "group": "Ukrainian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "anitube",
+    "url": "https://anitube.in.ua/",
+    "mirrors": [],
+    "tags": [
+     "Anime"
+    ],
+    "group": "Ukrainian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "sweet.tv",
+    "url": "https://sweet.tv/pl/",
+    "mirrors": [],
+    "tags": [
+     "Free w",
+     "Ads",
+     "Channels Only"
+    ],
+    "group": "Ukrainian",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Uzbek": [
+   {
+    "name": "uzmax.net",
+    "url": "https://uzmax.net/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Uzbek",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "UZMOVi",
+    "url": "https://uzmovi.net/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Uzbek",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "FreeKino",
+    "url": "https://freekino.net/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Uzbek",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AsilMedia",
+    "url": "https://asilmedia.org/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV"
+    ],
+    "group": "Uzbek",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ],
+  "Vietnamese": [
+   {
+    "name": "Sofaflix",
+    "url": "https://vuonphim.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Vietnamese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "kkphim",
+    "url": "https://kkphim.com/",
+    "mirrors": [
+     "https://kkphim2.com/"
+    ],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Vietnamese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "NGUỒN C",
+    "url": "https://phim.nguonc.com/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Sub",
+     "Dub",
+     "1080p"
+    ],
+    "group": "Vietnamese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "Trạm Phim",
+    "url": "https://tramphim.beer/",
+    "mirrors": [],
+    "tags": [
+     "Movies",
+     "TV",
+     "Anime",
+     "Sub",
+     "Dub",
+     "1080p",
+     "4K"
+    ],
+    "group": "Vietnamese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AnimeTVN",
+    "url": "https://animetvn.gay/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Chinese Animation",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Vietnamese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "AnimeVietsub",
+    "url": "https://animevietsub.zone/",
+    "mirrors": [],
+    "tags": [
+     "Anime",
+     "Chinese Animation",
+     "Sub",
+     "1080p"
+    ],
+    "group": "Vietnamese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "XemTV",
+    "url": "https://hd1.xemtv.net/",
+    "mirrors": [],
+    "tags": [
+     "Live TV",
+     "720p"
+    ],
+    "group": "Vietnamese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   },
+   {
+    "name": "HCMUT Courseware",
+    "url": "https://www.hcmut-courseware.org/courses",
+    "mirrors": [],
+    "tags": [
+     "Unofficial HCMUT Courses"
+    ],
+    "group": "Vietnamese",
+    "pick": false,
+    "index": false,
+    "note": "no address of this site answered from here"
+   }
+  ]
+ }
+}
