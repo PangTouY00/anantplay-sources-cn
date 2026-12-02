@@ -1,0 +1,33 @@
+{
+ "name": "AnantPlay 片源（中国实测筛选）",
+ "sources": [
+  {
+   "id": "sites-cn",
+   "name": "影视站点（实测能打开）",
+   "description": "2026-12-02 从这台网络逐个实测过：地址能打开、页面在 8 秒内返回。原列表里打不开的地址已移到单独的「打不开」列表。",
+   "type": "sites",
+   "url": "https://raw.githubusercontent.com/PangTouY00/anantplay-sources-cn/main/sites-ok.json"
+  },
+  {
+   "id": "events-cn",
+   "name": "赛事（实测能打开）",
+   "description": "同一轮实测：每场赛事只保留它列出的、这台网络能连上的直播站点。",
+   "type": "events",
+   "url": "https://raw.githubusercontent.com/PangTouY00/anantplay-sources-cn/main/events-ok.json"
+  },
+  {
+   "id": "title-links-cn",
+   "name": "片名直达链接（实测能打开）",
+   "description": "只保留实测能打开的站点。",
+   "type": "deeplinks",
+   "url": "https://raw.githubusercontent.com/PangTouY00/anantplay-sources-cn/main/deeplinks-ok.json"
+  },
+  {
+   "id": "sites-blocked",
+   "name": "影视站点（这台网络打不开）",
+   "description": "56 电影 + 42 剧集 + 24 体育 + 其余共 138 家：地址在本机直连不返回（被墙、被屏蔽或已停）。只有应用内的 WARP 隧道开着时才可能用，默认不加。",
+   "type": "sites",
+   "url": "https://raw.githubusercontent.com/PangTouY00/anantplay-sources-cn/main/sites-dead.json"
+  }
+ ]
+}
